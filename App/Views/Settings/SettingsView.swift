@@ -22,6 +22,7 @@ struct SettingsView: View {
     @AppStorage(SettingsKey.phraseImportWords) private var phraseImportWords = true
     @AppStorage(SettingsKey.phraseImportVerbs) private var phraseImportVerbs = true
     @AppStorage(SettingsKey.lastExport) private var lastExport: Double = 0
+    @AppStorage(SettingsKey.showAssistantButton) private var showsAssistant = true
 
     @State private var apiKey = ""
     @State private var keyStatus: String?
@@ -35,10 +36,12 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 goalSection
+                statsSection
                 apiSection
                 modelSection
                 grammarModelSection
                 studySection
+                assistantSection
                 importSection
                 backupSection
             }
@@ -245,6 +248,28 @@ struct SettingsView: View {
             Toggle("Speaking in mixed sessions", isOn: $speakingInMixed)
             Toggle("Read the answer aloud", isOn: $autoSpeak)
             Toggle("Show emoji in exercises", isOn: $showEmoji)
+        }
+    }
+
+    private var statsSection: some View {
+        Section {
+            NavigationLink {
+                StatsDashboardView()
+            } label: {
+                Label("Statistics", systemImage: "chart.bar.xaxis")
+            }
+        } footer: {
+            Text("The words you know best and the ones you get wrong most often; tap one to see its history.")
+        }
+    }
+
+    private var assistantSection: some View {
+        Section {
+            Toggle("Show assistant button", isOn: $showsAssistant)
+        } header: {
+            Text("Assistant")
+        } footer: {
+            Text("The ✨ button floats over every screen and answers questions about what you are looking at. Drag it to either side. It uses the grammar pills model and your OpenRouter key; only a short description of the screen and the last messages are sent.")
         }
     }
 

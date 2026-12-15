@@ -57,6 +57,7 @@ struct TutorChat {
     var clear: () -> Void
     /// The tutor's answer to the conversation so far, with the OpenRouter key.
     var answer: (_ key: String, _ history: [GrammarChatMessage]) async throws -> String
+    var title = "Ask the tutor"
 }
 
 /// A chat with the tutor: bubbles, ready-made questions, an optional photo and the input bar.
@@ -78,7 +79,7 @@ struct TutorChatView: View {
 
     var body: some View {
         conversation
-            .navigationTitle("Ask the tutor")
+            .navigationTitle(chat.title)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 if isSheet {

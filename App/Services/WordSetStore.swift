@@ -41,6 +41,12 @@ final class WordSetStore: ObservableObject {
         save()
     }
 
+    /// After duplicates were merged: removed words are replaced by the kept ones.
+    func remapWords(_ replacements: [UUID: UUID]) {
+        guard !replacements.isEmpty else { return }
+        replace(with: sets.map { $0.remapping(replacements) })
+    }
+
     /// From a backup.
     func replace(with sets: [WordSet]) {
         self.sets = sets

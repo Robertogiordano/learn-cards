@@ -8,8 +8,15 @@ struct WordEditView: View {
     /// Existing themes offered as shortcuts.
     let themes: [String]
     let onSave: (VocabEntry) -> Void
+    /// A word typed by hand: warns when it is already saved and offers to add to that one.
+    var checksDuplicates = false
+    /// Shows "Delete word" for a saved word.
+    var onDelete: (() -> Void)?
 
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.modelContext) private var context
+    @State private var confirmsDuplicate = false
+    @State private var confirmsDelete = false
     @State private var draft: VocabEntry
     @State private var englishText: String
     @State private var pluralText: String
@@ -23,9 +30,12 @@ struct WordEditView: View {
     @Query private var vocabulary: [Word]
     @AppStorage(SettingsKey.model) private var model = OpenRouterModels.defaultModel
 
-    init(title: String, entry: VocabEntry, themes: [String] = [], onSave: @escaping (VocabEntry) -> Void) {
+    init(title: String, entry: VocabEntry, themes: [String] = [], checksDuplicates: Bool = false,
+         onDelete: (() -> Void)? = nil, onSave: @escaping (VocabEntry) -> Void) {
         self.title = title
         self.themes = themes
+        self.checksDuplicates = checksDuplicates
+        self.onDelete = onDelete
         self.onSave = onSave
         _draft = State(initialValue: entry)
         _englishText = State(initialValue: entry.english.joined(separator: " / "))
@@ -39,6 +49,34 @@ struct WordEditView: View {
 
     private var isValid: Bool { !draft.german.trimmed.isEmpty && !englishList.isEmpty }
 
+    /// The saved word being edited, if any: its statistics are shown.
+    private var savedWord: Word? { vocabulary.first { $0.id == draft.id } }
+
+    /// The form as the assistant sees it, with the saved word's history.
+    private var assistantScreen: AssistantScreen {
+        var lines = ["German: \(draft.article.map { $0.rawValue + " " } ?? "")\(draft.german)",
+                     "Plural: \(pluralText.isEmpty ? "–" : pluralText)",
+                     "English: \(englishText)",
+                     "Theme: \(draft.category)"]
+        if !parts.isEmpty { lines.append("Parts: " + parts.joined(separator: " + ")) }
+        if let savedWord {
+            lines.append("History: \(savedWord.timesCorrect) right, \(savedWord.timesWrong) wrong, level \(savedWord.mastery.level.title).")
+        }
+        if !duplicates.isEmpty { lines.append("Already saved: " + duplicates.map(\.entry.fullGerman).joined(separator: ", ")) }
+        return AssistantScreen(title: title + " (word form)", details: lines.joined(separator: "\n"),
+                               suggestions: ["Is this word correct?", "Give me example sentences with this word",
+                                             "How do I remember the gender?"])
+    }
+
+    /// Saved words the one being typed would duplicate.
+    private var duplicates: [Word] {
+        guard checksDuplicates else { return [] }
+        let matches = DuplicateFinder.matches(german: draft.german, article: draft.article,
+                                              in: vocabulary.map(\.duplicateCandidate), excluding: draft.id)
+        let ids = Set(matches.map(\.id))
+        return vocabulary.filter { ids.contains($0.id) }
+    }
+
     var body: some View {
         NavigationStack {
             Form {
@@ -50,6 +88,9 @@ struct WordEditView: View {
                             // A new word: Return fills the rest, like the button.
                             if englishList.isEmpty, !draft.german.trimmed.isEmpty { fillWithAI() }
                         }
+                    if !duplicates.isEmpty {
+                        DuplicateWarning(words: duplicates)
+                    }
                     AIFillButton(isFilling: isFilling, message: fillMessage, action: fillWithAI)
                         .disabled(draft.german.trimmed.isEmpty || isFilling)
                     Picker("Article", selection: $draft.article) {
@@ -100,9 +141,20 @@ struct WordEditView: View {
                     }
                     TextField("Emoji", text: $draft.emoji)
                 }
+                if let savedWord {
+                    WordStatsSection(word: savedWord)
+                }
+                if onDelete != nil {
+                    Section {
+                        Button("Delete word", systemImage: "trash", role: .destructive) { confirmsDelete = true }
+                    } footer: {
+                        Text("Removes the word with its progress. Word sets that hold it simply skip it.")
+                    }
+                }
             }
             .navigationTitle(title)
             .navigationBarTitleDisplayMode(.inline)
+            .assistantContext(assistantScreen)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Cancel") { dismiss() }
@@ -111,6 +163,25 @@ struct WordEditView: View {
                     Button("Save", action: save)
                         .disabled(!isValid)
                 }
+            }
+            .confirmationDialog("Already in your vocabulary", isPresented: $confirmsDuplicate, titleVisibility: .visible) {
+                if let existing = duplicates.first {
+                    Button("Add to “\(existing.entry.withArticle)”") { mergeIntoExisting(existing) }
+                }
+                Button("Save as a separate word") { commit(finalEntry()) }
+                Button("Cancel", role: .cancel) {}
+            } message: {
+                Text("“\(duplicates.first?.entry.fullGerman ?? draft.german)” is already saved. Adding to it keeps its progress and joins the translations.")
+            }
+            .confirmationDialog("Delete “\(draft.german)”?", isPresented: $confirmsDelete, titleVisibility: .visible) {
+                Button("Delete word", role: .destructive) {
+                    // Close the form first, so nothing on screen reads the deleted word.
+                    let delete = onDelete
+                    dismiss()
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { delete?() }
+                }
+            } message: {
+                Text("Its progress and statistics are lost.")
             }
         }
     }
@@ -289,6 +360,27 @@ struct WordEditView: View {
     }
 
     private func save() {
+        if !duplicates.isEmpty {
+            confirmsDuplicate = true
+            return
+        }
+        commit(finalEntry())
+    }
+
+    private func commit(_ entry: VocabEntry) {
+        onSave(entry)
+        dismiss()
+    }
+
+    /// The typed word joins the saved copy instead of becoming a second one.
+    private func mergeIntoExisting(_ existing: Word) {
+        existing.absorb(finalEntry())
+        try? context.save()
+        dismiss()
+    }
+
+    /// The form as an entry, tidied up.
+    private func finalEntry() -> VocabEntry {
         var entry = draft
         entry.german = draft.german.trimmed
         entry.english = englishList
@@ -303,8 +395,32 @@ struct WordEditView: View {
         entry.category = category.isEmpty
             ? (entry.isCompound ? VocabEntry.compoundCategory : VocabEntry.defaultCategory)
             : category
-        onSave(entry)
-        dismiss()
+        return entry
+    }
+}
+
+/// Shown while typing a word that is already saved.
+struct DuplicateWarning: View {
+    let words: [Word]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Label("Already in your vocabulary", systemImage: "exclamationmark.triangle.fill")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.orange)
+            ForEach(words) { word in
+                HStack(spacing: 8) {
+                    Text(word.emoji)
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text(word.entry.fullGerman).font(.subheadline)
+                        Text("\(word.english.joined(separator: ", ")) · \(word.category)")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .padding(.vertical, 2)
     }
 }
 
