@@ -1,0 +1,474 @@
+{
+ "topics": [
+  {
+   "topic": "Personal pronouns (Personalpronomen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "___ heiße Anna.",
+     "options": [
+      "Du",
+      "Ich",
+      "Er"
+     ],
+     "answers": [
+      "Ich"
+     ],
+     "english": "My name is Anna.",
+     "explanation": "heiße ends in -e: ich."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Woher kommst ___?",
+     "options": [
+      "ihr",
+      "Sie",
+      "du"
+     ],
+     "answers": [
+      "du"
+     ],
+     "english": "Where are you from?",
+     "explanation": "kommst ends in -st: du."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das ist Herr Klein. ___ ist Lehrer.",
+     "options": [
+      "Sie",
+      "Es",
+      "Er"
+     ],
+     "answers": [
+      "Er"
+     ],
+     "english": "This is Mr Klein. He is a teacher.",
+     "explanation": "A man: er."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das ist Frau Weber. ___ wohnt in Bern.",
+     "options": [
+      "Er",
+      "Es",
+      "Sie"
+     ],
+     "answers": [
+      "Sie"
+     ],
+     "english": "This is Mrs Weber. She lives in Bern.",
+     "explanation": "A woman: sie, verb in -t."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Lisa und Tom, woher kommt ___?",
+     "options": [
+      "du",
+      "ihr",
+      "sie"
+     ],
+     "answers": [
+      "ihr"
+     ],
+     "english": "Lisa and Tom, where are you from?",
+     "explanation": "Talking to two friends: ihr, verb in -t."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Herr Braun, wie heißen ___?",
+     "options": [
+      "Sie",
+      "du",
+      "ihr"
+     ],
+     "answers": [
+      "Sie"
+     ],
+     "english": "Mr Braun, what is your name?",
+     "explanation": "Polite address: Sie, with a capital S."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Tisch ist neu. ___ ist schön.",
+     "answers": [
+      "Er"
+     ],
+     "english": "The table is new. It is nice.",
+     "explanation": "der Tisch → er."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das Buch ist teuer. ___ kostet 20 Euro.",
+     "answers": [
+      "Es"
+     ],
+     "english": "The book is expensive. It costs 20 euros.",
+     "explanation": "das Buch → es."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Lampe ist alt. ___ ist kaputt.",
+     "answers": [
+      "Sie"
+     ],
+     "english": "The lamp is old. It is broken.",
+     "explanation": "die Lampe → sie."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Anna und ich lernen Deutsch. ___ lernen jeden Tag.",
+     "answers": [
+      "Wir"
+     ],
+     "english": "Anna and I learn German. We learn every day.",
+     "explanation": "Anna und ich = wir."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match German and English",
+     "pairs": [
+      {
+       "left": "ich",
+       "right": "I"
+      },
+      {
+       "left": "du",
+       "right": "you (friend)"
+      },
+      {
+       "left": "wir",
+       "right": "we"
+      },
+      {
+       "left": "ihr",
+       "right": "you all"
+      },
+      {
+       "left": "sie",
+       "right": "they"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "prompt": "Friendly du or polite Sie?",
+     "pairs": [
+      {
+       "left": "my brother",
+       "right": "du"
+      },
+      {
+       "left": "a police officer",
+       "right": "Sie"
+      },
+      {
+       "left": "a classmate",
+       "right": "du"
+      },
+      {
+       "left": "the hotel receptionist",
+       "right": "Sie"
+      },
+      {
+       "left": "a child",
+       "right": "du"
+      },
+      {
+       "left": "a customer",
+       "right": "Sie"
+      }
+     ],
+     "explanation": "du for friends, family and children; Sie for adults you don't know and at work."
+    }
+   ]
+  },
+  {
+   "topic": "Present tense (Verbkonjugation Präsens)",
+   "exercises": [
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ in Hamburg. (wohnen)",
+     "answers": [
+      "wohne"
+     ],
+     "english": "I live in Hamburg.",
+     "explanation": "ich → -e."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Du ___ Deutsch. (lernen)",
+     "answers": [
+      "lernst"
+     ],
+     "english": "You learn German.",
+     "explanation": "du → -st."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ bei Siemens. (arbeiten)",
+     "answers": [
+      "arbeitet"
+     ],
+     "english": "He works at Siemens.",
+     "explanation": "Stem in -t: extra -e- before -t."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir ___ aus Italien. (kommen)",
+     "answers": [
+      "kommen"
+     ],
+     "english": "We come from Italy.",
+     "explanation": "wir → -en, like the infinitive."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ihr ___ heute Abend. (kochen)",
+     "answers": [
+      "kocht"
+     ],
+     "english": "You (all) cook tonight.",
+     "explanation": "ihr → -t."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wie alt ___ du?",
+     "options": [
+      "ist",
+      "bin",
+      "bist"
+     ],
+     "answers": [
+      "bist"
+     ],
+     "english": "How old are you?",
+     "explanation": "sein: du bist."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir ___ zwei Kinder.",
+     "options": [
+      "hat",
+      "habt",
+      "haben"
+     ],
+     "answers": [
+      "haben"
+     ],
+     "english": "We have two children.",
+     "explanation": "haben: wir haben."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Fährst du oder ___ Paul?",
+     "options": [
+      "fahrt",
+      "fährst",
+      "fährt"
+     ],
+     "answers": [
+      "fährt"
+     ],
+     "english": "Are you driving or is Paul?",
+     "explanation": "fahren: a → ä with du and er."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie ___ gut Englisch. (she)",
+     "options": [
+      "sprecht",
+      "spricht",
+      "sprechen"
+     ],
+     "answers": [
+      "spricht"
+     ],
+     "english": "She speaks English well.",
+     "explanation": "sprechen: e → i, er/sie spricht."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Was ___ du gern?",
+     "options": [
+      "liest",
+      "lest",
+      "lesen"
+     ],
+     "answers": [
+      "liest"
+     ],
+     "english": "What do you like to read?",
+     "explanation": "lesen: e → ie, du liest."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make it about er: Ich nehme den Bus.",
+     "answers": [
+      "Er nimmt den Bus."
+     ],
+     "english": "He takes the bus.",
+     "explanation": "nehmen → er nimmt (e → i, and -mm-)."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the person and the form of sein",
+     "pairs": [
+      {
+       "left": "ich",
+       "right": "bin"
+      },
+      {
+       "left": "du",
+       "right": "bist"
+      },
+      {
+       "left": "ihr",
+       "right": "seid"
+      },
+      {
+       "left": "wir",
+       "right": "sind"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Verb position (Verbpositionen)",
+   "exercises": [
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich komme aus Spanien."
+     ],
+     "english": "I come from Spain.",
+     "explanation": "Verb in position 2."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Woher kommst du?"
+     ],
+     "english": "Where are you from?",
+     "explanation": "W-question: W-word, verb, subject."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Kommst du aus Polen?"
+     ],
+     "english": "Are you from Poland?",
+     "explanation": "Yes/no question: verb first."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Heute lerne ich Deutsch.",
+      "Ich lerne heute Deutsch."
+     ],
+     "english": "Today I'm learning German.",
+     "explanation": "Time first, then the verb, then the subject."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wo wohnt ihr jetzt?"
+     ],
+     "english": "Where do you live now?",
+     "explanation": "W-question: verb in position 2."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which sentence is right?",
+     "options": [
+      "Arbeite morgen ich.",
+      "Morgen arbeite ich.",
+      "Morgen ich arbeite."
+     ],
+     "answers": [
+      "Morgen arbeite ich."
+     ],
+     "english": "Tomorrow I work.",
+     "explanation": "The verb stays in position 2."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is a yes/no question?",
+     "options": [
+      "Sprichst du Deutsch?",
+      "Was sprichst du?",
+      "Du sprichst Deutsch."
+     ],
+     "answers": [
+      "Sprichst du Deutsch?"
+     ],
+     "english": "Do you speak German?",
+     "explanation": "Verb first: yes/no question."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a yes/no question: Du wohnst in Wien.",
+     "answers": [
+      "Wohnst du in Wien?"
+     ],
+     "english": "Do you live in Vienna?",
+     "explanation": "Put the verb first."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Start with 'Am Montag': Ich gehe ins Kino.",
+     "answers": [
+      "Am Montag gehe ich ins Kino."
+     ],
+     "english": "On Monday I go to the cinema.",
+     "explanation": "Verb stays second, the subject moves after it."
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ heißt du? – Ich heiße Mia.",
+     "answers": [
+      "Wie"
+     ],
+     "english": "What's your name?",
+     "explanation": "Wie heißt du? asks for a name."
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ wohnst du? – In München.",
+     "answers": [
+      "Wo"
+     ],
+     "english": "Where do you live?",
+     "explanation": "Wo asks for a place."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the question and the answer",
+     "pairs": [
+      {
+       "left": "Wer ist das?",
+       "right": "Das ist Tom."
+      },
+      {
+       "left": "Woher kommst du?",
+       "right": "Aus Rom."
+      },
+      {
+       "left": "Wann kommst du?",
+       "right": "Um acht."
+      },
+      {
+       "left": "Wie geht's?",
+       "right": "Gut, danke."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

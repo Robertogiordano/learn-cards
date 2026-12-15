@@ -1,0 +1,2248 @@
+{
+ "topics": [
+  {
+   "topic": "Personal pronouns (Personalpronomen)",
+   "tables": [
+    {
+     "title": "Personal pronouns",
+     "headers": [
+      "person",
+      "singular",
+      "plural"
+     ],
+     "rows": [
+      [
+       "1st",
+       "ich (I)",
+       "wir (we)"
+      ],
+      [
+       "2nd informal",
+       "du (you)",
+       "ihr (you all)"
+      ],
+      [
+       "3rd",
+       "er (he) / sie (she) / es (it)",
+       "sie (they)"
+      ],
+      [
+       "polite",
+       "Sie (you)",
+       "Sie (you)"
+      ]
+     ],
+     "note": "der → er, die → sie, das → es, also for things."
+    },
+    {
+     "title": "sie, sie or Sie?",
+     "headers": [
+      "word",
+      "verb ending",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "sie",
+       "-t",
+       "she",
+       "Sie wohnt in Köln."
+      ],
+      [
+       "sie",
+       "-en",
+       "they",
+       "Sie wohnen in Köln."
+      ],
+      [
+       "Sie",
+       "-en",
+       "you (polite)",
+       "Wo wohnen Sie?"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Present tense (Verbkonjugation Präsens)",
+   "tables": [
+    {
+     "title": "Regular verbs: wohnen, arbeiten",
+     "headers": [
+      "",
+      "wohnen",
+      "arbeiten",
+      "ending"
+     ],
+     "rows": [
+      [
+       "ich",
+       "wohne",
+       "arbeite",
+       "-e"
+      ],
+      [
+       "du",
+       "wohnst",
+       "arbeitest",
+       "-st"
+      ],
+      [
+       "er/sie/es",
+       "wohnt",
+       "arbeitet",
+       "-t"
+      ],
+      [
+       "wir",
+       "wohnen",
+       "arbeiten",
+       "-en"
+      ],
+      [
+       "ihr",
+       "wohnt",
+       "arbeitet",
+       "-t"
+      ],
+      [
+       "sie/Sie",
+       "wohnen",
+       "arbeiten",
+       "-en"
+      ]
+     ],
+     "note": "Stem ending in -t or -d: add -e- (du arbeitest, er findet)."
+    },
+    {
+     "title": "sein and haben",
+     "headers": [
+      "",
+      "sein",
+      "haben"
+     ],
+     "rows": [
+      [
+       "ich",
+       "bin",
+       "habe"
+      ],
+      [
+       "du",
+       "bist",
+       "hast"
+      ],
+      [
+       "er/sie/es",
+       "ist",
+       "hat"
+      ],
+      [
+       "wir",
+       "sind",
+       "haben"
+      ],
+      [
+       "ihr",
+       "seid",
+       "habt"
+      ],
+      [
+       "sie/Sie",
+       "sind",
+       "haben"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Stem-changing verbs (only du and er/sie/es)",
+     "headers": [
+      "infinitive",
+      "change",
+      "du",
+      "er/sie/es"
+     ],
+     "rows": [
+      [
+       "fahren",
+       "a → ä",
+       "fährst",
+       "fährt"
+      ],
+      [
+       "schlafen",
+       "a → ä",
+       "schläfst",
+       "schläft"
+      ],
+      [
+       "sprechen",
+       "e → i",
+       "sprichst",
+       "spricht"
+      ],
+      [
+       "essen",
+       "e → i",
+       "isst",
+       "isst"
+      ],
+      [
+       "lesen",
+       "e → ie",
+       "liest",
+       "liest"
+      ],
+      [
+       "sehen",
+       "e → ie",
+       "siehst",
+       "sieht"
+      ],
+      [
+       "nehmen",
+       "e → i",
+       "nimmst",
+       "nimmt"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Verb position (Verbpositionen)",
+   "tables": [
+    {
+     "title": "Where the verb goes",
+     "headers": [
+      "sentence type",
+      "position 1",
+      "verb",
+      "rest"
+     ],
+     "rows": [
+      [
+       "statement",
+       "Ich",
+       "wohne",
+       "in Berlin."
+      ],
+      [
+       "statement, time first",
+       "Heute",
+       "arbeite",
+       "ich nicht."
+      ],
+      [
+       "W-question",
+       "Wo",
+       "wohnst",
+       "du?"
+      ],
+      [
+       "yes/no question",
+       "—",
+       "Wohnst",
+       "du in Berlin?"
+      ]
+     ],
+     "note": "Statements and W-questions: verb in position 2. Yes/no questions: verb first."
+    },
+    {
+     "title": "Question words",
+     "headers": [
+      "W-word",
+      "meaning"
+     ],
+     "rows": [
+      [
+       "Wer?",
+       "who"
+      ],
+      [
+       "Was?",
+       "what"
+      ],
+      [
+       "Wo?",
+       "where"
+      ],
+      [
+       "Woher?",
+       "where from"
+      ],
+      [
+       "Wohin?",
+       "where to"
+      ],
+      [
+       "Wie?",
+       "how"
+      ],
+      [
+       "Wann?",
+       "when"
+      ],
+      [
+       "Warum?",
+       "why"
+      ],
+      [
+       "Wie viel?",
+       "how much"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Articles (Artikel)",
+   "tables": [
+    {
+     "title": "Definite and indefinite articles (nominative)",
+     "headers": [
+      "gender",
+      "definite",
+      "indefinite",
+      "negative"
+     ],
+     "rows": [
+      [
+       "masculine",
+       "der Tisch",
+       "ein Tisch",
+       "kein Tisch"
+      ],
+      [
+       "feminine",
+       "die Lampe",
+       "eine Lampe",
+       "keine Lampe"
+      ],
+      [
+       "neuter",
+       "das Buch",
+       "ein Buch",
+       "kein Buch"
+      ],
+      [
+       "plural",
+       "die Bücher",
+       "— Bücher",
+       "keine Bücher"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Gender hints from the ending",
+     "headers": [
+      "ending",
+      "usually",
+      "examples"
+     ],
+     "rows": [
+      [
+       "-ung, -heit, -keit, -ion, -schaft",
+       "die",
+       "die Wohnung, die Freiheit, die Nation"
+      ],
+      [
+       "-e (many)",
+       "die",
+       "die Lampe, die Tasche"
+      ],
+      [
+       "-chen, -lein",
+       "das",
+       "das Mädchen, das Brötchen"
+      ],
+      [
+       "-ment, -um",
+       "das",
+       "das Dokument, das Museum"
+      ],
+      [
+       "-er (people, tools), -ling, -ismus",
+       "der",
+       "der Lehrer, der Computer, der Frühling"
+      ],
+      [
+       "days, months, seasons",
+       "der",
+       "der Montag, der Mai, der Winter"
+      ]
+     ],
+     "note": "Always learn a noun with its article."
+    }
+   ]
+  },
+  {
+   "topic": "Plural (Plural)",
+   "tables": [
+    {
+     "title": "Plural patterns",
+     "headers": [
+      "pattern",
+      "singular",
+      "plural",
+      "typical for"
+     ],
+     "rows": [
+      [
+       "-e",
+       "der Tisch",
+       "die Tische",
+       "many masculine nouns"
+      ],
+      [
+       "¨-e",
+       "der Stuhl",
+       "die Stühle",
+       "masculine with a, o, u"
+      ],
+      [
+       "-(e)n",
+       "die Lampe",
+       "die Lampen",
+       "almost all feminine nouns"
+      ],
+      [
+       "-er / ¨-er",
+       "das Buch",
+       "die Bücher",
+       "many short neuter nouns"
+      ],
+      [
+       "-s",
+       "das Handy",
+       "die Handys",
+       "words from other languages, ending in a vowel"
+      ],
+      [
+       "— / ¨",
+       "der Lehrer / die Mutter",
+       "die Lehrer / die Mütter",
+       "nouns in -er, -el, -en"
+      ]
+     ],
+     "note": "The plural article is always die."
+    }
+   ]
+  },
+  {
+   "topic": "Compound nouns (Komposita)",
+   "tables": [
+    {
+     "title": "How compounds are built",
+     "headers": [
+      "first part",
+      "linking",
+      "last part",
+      "compound"
+     ],
+     "rows": [
+      [
+       "die Küche",
+       "—",
+       "der Tisch",
+       "der Küchentisch"
+      ],
+      [
+       "das Haus",
+       "—",
+       "die Tür",
+       "die Haustür"
+      ],
+      [
+       "die Arbeit",
+       "-s-",
+       "der Platz",
+       "der Arbeitsplatz"
+      ],
+      [
+       "die Sonne",
+       "-n-",
+       "die Brille",
+       "die Sonnenbrille"
+      ],
+      [
+       "schreiben (verb)",
+       "stem",
+       "der Tisch",
+       "der Schreibtisch"
+      ],
+      [
+       "groß (adjective)",
+       "—",
+       "die Stadt",
+       "die Großstadt"
+      ]
+     ],
+     "note": "The last part gives the article and the meaning; the first part describes it."
+    }
+   ]
+  },
+  {
+   "topic": "Negation (Negation)",
+   "tables": [
+    {
+     "title": "kein or nicht?",
+     "headers": [
+      "negate…",
+      "word",
+      "example"
+     ],
+     "rows": [
+      [
+       "a noun with ein / no article",
+       "kein",
+       "Das ist kein Tisch. Ich habe keine Zeit."
+      ],
+      [
+       "a verb",
+       "nicht",
+       "Ich arbeite nicht."
+      ],
+      [
+       "an adjective",
+       "nicht",
+       "Das ist nicht teuer."
+      ],
+      [
+       "a noun with der/die/das or a name",
+       "nicht",
+       "Das ist nicht der Bus. Das ist nicht Tom."
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "kein like ein (nominative / accusative)",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "nominative",
+       "kein",
+       "keine",
+       "kein",
+       "keine"
+      ],
+      [
+       "accusative",
+       "keinen",
+       "keine",
+       "kein",
+       "keine"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Answering questions",
+     "headers": [
+      "question",
+      "answer yes",
+      "answer no"
+     ],
+     "rows": [
+      [
+       "Hast du Zeit?",
+       "Ja.",
+       "Nein."
+      ],
+      [
+       "Hast du keine Zeit?",
+       "Doch!",
+       "Nein."
+      ]
+     ],
+     "note": "Doch says yes to a negative question."
+    }
+   ]
+  },
+  {
+   "topic": "Verbs with an accusative object (Verben mit Akkusativobjekt)",
+   "tables": [
+    {
+     "title": "Articles in the accusative",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "nominative",
+       "der / ein / kein",
+       "die / eine / keine",
+       "das / ein / kein",
+       "die / – / keine"
+      ],
+      [
+       "accusative",
+       "den / einen / keinen",
+       "die / eine / keine",
+       "das / ein / kein",
+       "die / – / keine"
+      ]
+     ],
+     "note": "Only masculine changes: der → den, ein → einen."
+    },
+    {
+     "title": "Common verbs with an accusative object",
+     "headers": [
+      "verb",
+      "example"
+     ],
+     "rows": [
+      [
+       "haben",
+       "Ich habe einen Bruder."
+      ],
+      [
+       "möchten",
+       "Ich möchte einen Kaffee."
+      ],
+      [
+       "essen",
+       "Er isst den Salat."
+      ],
+      [
+       "trinken",
+       "Wir trinken einen Tee."
+      ],
+      [
+       "brauchen",
+       "Ich brauche einen Stift."
+      ],
+      [
+       "kaufen",
+       "Sie kauft den Käse."
+      ],
+      [
+       "nehmen",
+       "Ich nehme die Suppe."
+      ],
+      [
+       "mögen",
+       "Magst du den Film?"
+      ],
+      [
+       "sehen",
+       "Ich sehe einen Hund."
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Personal pronouns in the accusative (Personalpronomen im Akkusativ)",
+   "tables": [
+    {
+     "title": "Nominative and accusative",
+     "headers": [
+      "nominative",
+      "accusative",
+      "example"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mich",
+       "Er besucht mich."
+      ],
+      [
+       "du",
+       "dich",
+       "Ich liebe dich."
+      ],
+      [
+       "er",
+       "ihn",
+       "Ich kenne ihn."
+      ],
+      [
+       "sie",
+       "sie",
+       "Ich sehe sie."
+      ],
+      [
+       "es",
+       "es",
+       "Ich nehme es."
+      ],
+      [
+       "wir",
+       "uns",
+       "Sie fragt uns."
+      ],
+      [
+       "ihr",
+       "euch",
+       "Ich rufe euch an."
+      ],
+      [
+       "sie / Sie",
+       "sie / Sie",
+       "Ich verstehe Sie."
+      ]
+     ],
+     "note": "Only ich, du, er, wir, ihr change. For things: der Kuchen → ihn, die Suppe → sie, das Brot → es."
+    }
+   ]
+  },
+  {
+   "topic": "Using articles (Artikel-Gebrauch)",
+   "tables": [
+    {
+     "title": "Which article?",
+     "headers": [
+      "use",
+      "when",
+      "example"
+     ],
+     "rows": [
+      [
+       "ein / eine",
+       "something new, mentioned for the first time",
+       "Da ist ein Café."
+      ],
+      [
+       "der / die / das",
+       "something known, already mentioned, unique",
+       "Das Café ist gemütlich. Der Mond ist schön."
+      ],
+      [
+       "no article",
+       "plural in general, uncountables, names, jobs, nationalities",
+       "Ich esse gern Äpfel. Er ist Arzt."
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "First time, then known",
+     "headers": [
+      "first",
+      "then"
+     ],
+     "rows": [
+      [
+       "Ich habe einen Hund.",
+       "Der Hund heißt Bello."
+      ],
+      [
+       "Hier ist eine Pizzeria.",
+       "Die Pizzeria ist gut."
+      ],
+      [
+       "Das ist ein Foto.",
+       "Das Foto ist von 2020."
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Zero article (Nullartikel)",
+   "tables": [
+    {
+     "title": "No article",
+     "headers": [
+      "case",
+      "example"
+     ],
+     "rows": [
+      [
+       "uncountable food and drink in general",
+       "Ich trinke Kaffee. Wir essen Brot."
+      ],
+      [
+       "quantities",
+       "ein Kilo Tomaten, zwei Liter Milch, eine Tasse Tee"
+      ],
+      [
+       "professions after sein / werden",
+       "Sie ist Ärztin."
+      ],
+      [
+       "nationalities",
+       "Er ist Italiener."
+      ],
+      [
+       "names and most countries / cities",
+       "Das ist Anna. Ich wohne in Spanien."
+      ],
+      [
+       "plural in general",
+       "Kinder spielen gern."
+      ],
+      [
+       "materials and abstract nouns",
+       "Der Tisch ist aus Holz. Ich habe Zeit."
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Punctuation (Satzzeichen)",
+   "tables": [
+    {
+     "title": "Punctuation marks",
+     "headers": [
+      "mark",
+      "name",
+      "use",
+      "example"
+     ],
+     "rows": [
+      [
+       ".",
+       "Punkt",
+       "end of a statement",
+       "Ich heiße Ben."
+      ],
+      [
+       "?",
+       "Fragezeichen",
+       "end of a question",
+       "Wie heißt du?"
+      ],
+      [
+       "!",
+       "Ausrufezeichen",
+       "commands, strong feelings",
+       "Komm schnell! Toll!"
+      ],
+      [
+       ",",
+       "Komma",
+       "lists (not before und / oder)",
+       "Ich kaufe Brot, Käse und Milch."
+      ],
+      [
+       ",",
+       "Komma",
+       "before aber, sondern (and denn)",
+       "Ich komme, aber spät."
+      ],
+      [
+       ":",
+       "Doppelpunkt",
+       "before a list or direct speech",
+       "Er sagt: „Hallo!“"
+      ]
+     ],
+     "note": "Nouns always start with a capital letter, and so does polite Sie."
+    }
+   ]
+  },
+  {
+   "topic": "Separable and inseparable verbs (trennbare und untrennbare Verben)",
+   "tables": [
+    {
+     "title": "Separable verbs: prefix at the end",
+     "headers": [
+      "infinitive",
+      "statement",
+      "question"
+     ],
+     "rows": [
+      [
+       "aufstehen",
+       "Ich stehe um 7 Uhr auf.",
+       "Wann stehst du auf?"
+      ],
+      [
+       "anrufen",
+       "Er ruft seine Mutter an.",
+       "Rufst du mich an?"
+      ],
+      [
+       "einkaufen",
+       "Wir kaufen am Samstag ein.",
+       "Kaufst du heute ein?"
+      ],
+      [
+       "fernsehen",
+       "Sie sieht am Abend fern.",
+       "Siehst du oft fern?"
+      ],
+      [
+       "mitkommen",
+       "Kommst du mit?",
+       "—"
+      ]
+     ],
+     "note": "Separable prefixes are stressed: AUFstehen, ANrufen."
+    },
+    {
+     "title": "Prefixes",
+     "headers": [
+      "separable (stressed)",
+      "inseparable (never stressed)"
+     ],
+     "rows": [
+      [
+       "ab-, an-, auf-, aus-, ein-, mit-",
+       "be-, emp-, ent-, er-"
+      ],
+      [
+       "nach-, vor-, weg-, zu-, zurück-",
+       "ge-, miss-, ver-, zer-"
+      ],
+      [
+       "abholen, anfangen, ausgehen",
+       "besuchen, verstehen, erzählen"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Adverbs and conjunctions (Adverbien und Konjunktionen)",
+   "tables": [
+    {
+     "title": "Conjunctions: position 0, no change in word order",
+     "headers": [
+      "word",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "und",
+       "and",
+       "Ich koche und du spülst."
+      ],
+      [
+       "aber",
+       "but",
+       "Ich bin müde, aber ich lerne."
+      ],
+      [
+       "oder",
+       "or",
+       "Kommst du oder bleibst du?"
+      ],
+      [
+       "denn",
+       "because",
+       "Ich bleibe zu Hause, denn ich bin krank."
+      ],
+      [
+       "sondern",
+       "but rather",
+       "Nicht Tee, sondern Kaffee."
+      ]
+     ],
+     "note": "Remember UADOS: und, aber, denn, oder, sondern."
+    },
+    {
+     "title": "Adverbs: position 1, verb comes next",
+     "headers": [
+      "word",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "dann",
+       "then",
+       "Dann trinke ich Kaffee."
+      ],
+      [
+       "danach",
+       "after that",
+       "Danach gehe ich zur Arbeit."
+      ],
+      [
+       "zuerst",
+       "first",
+       "Zuerst dusche ich."
+      ],
+      [
+       "später",
+       "later",
+       "Später rufe ich dich an."
+      ],
+      [
+       "deshalb",
+       "that's why",
+       "Deshalb lerne ich Deutsch."
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Ordinal numbers (Ordinalzahlen)",
+   "tables": [
+    {
+     "title": "Ordinal numbers",
+     "headers": [
+      "number",
+      "der …",
+      "am … (date)"
+     ],
+     "rows": [
+      [
+       "1.",
+       "der erste",
+       "am ersten"
+      ],
+      [
+       "2.",
+       "der zweite",
+       "am zweiten"
+      ],
+      [
+       "3.",
+       "der dritte",
+       "am dritten"
+      ],
+      [
+       "4.",
+       "der vierte",
+       "am vierten"
+      ],
+      [
+       "7.",
+       "der siebte",
+       "am siebten"
+      ],
+      [
+       "8.",
+       "der achte",
+       "am achten"
+      ],
+      [
+       "19.",
+       "der neunzehnte",
+       "am neunzehnten"
+      ],
+      [
+       "20.",
+       "der zwanzigste",
+       "am zwanzigsten"
+      ],
+      [
+       "31.",
+       "der einunddreißigste",
+       "am einunddreißigsten"
+      ]
+     ],
+     "note": "1–19: -te; from 20: -ste. Irregular: erste, dritte, siebte, achte."
+    },
+    {
+     "title": "Dates",
+     "headers": [
+      "question",
+      "answer"
+     ],
+     "rows": [
+      [
+       "Der Wievielte ist heute?",
+       "Heute ist der dritte Mai. (der 3. Mai)"
+      ],
+      [
+       "Wann hast du Geburtstag?",
+       "Am zwölften Juni. (am 12. Juni)"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Time prepositions (temporale Präpositionen)",
+   "tables": [
+    {
+     "title": "Time prepositions",
+     "headers": [
+      "preposition",
+      "used for",
+      "example"
+     ],
+     "rows": [
+      [
+       "um",
+       "clock time",
+       "um 8 Uhr"
+      ],
+      [
+       "am",
+       "days, dates, parts of the day",
+       "am Montag, am 3. Mai, am Abend"
+      ],
+      [
+       "im",
+       "months, seasons",
+       "im Juli, im Winter"
+      ],
+      [
+       "in der",
+       "weeks",
+       "in der Woche"
+      ],
+      [
+       "von … bis",
+       "from … to",
+       "von 9 bis 17 Uhr"
+      ],
+      [
+       "ab",
+       "from … on",
+       "ab Montag"
+      ],
+      [
+       "vor / nach",
+       "before / after",
+       "vor dem Kurs, nach der Arbeit"
+      ],
+      [
+       "—",
+       "years",
+       "2024 / im Jahr 2024"
+      ]
+     ],
+     "note": "Exception: in der Nacht."
+    }
+   ]
+  },
+  {
+   "topic": "Possessive articles (Possessivartikel)",
+   "tables": [
+    {
+     "title": "Possessive articles",
+     "headers": [
+      "person",
+      "possessive",
+      "example"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mein",
+       "mein Bruder"
+      ],
+      [
+       "du",
+       "dein",
+       "dein Auto"
+      ],
+      [
+       "er / es",
+       "sein",
+       "sein Hund"
+      ],
+      [
+       "sie",
+       "ihr",
+       "ihr Mann"
+      ],
+      [
+       "wir",
+       "unser",
+       "unser Haus"
+      ],
+      [
+       "ihr",
+       "euer",
+       "eure Wohnung"
+      ],
+      [
+       "sie (they)",
+       "ihr",
+       "ihre Kinder"
+      ],
+      [
+       "Sie (polite)",
+       "Ihr",
+       "Ihr Name"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Endings like ein / kein",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "nominative",
+       "mein",
+       "meine",
+       "mein",
+       "meine"
+      ],
+      [
+       "accusative",
+       "meinen",
+       "meine",
+       "mein",
+       "meine"
+      ]
+     ],
+     "note": "euer loses its e with an ending: eure, euren."
+    }
+   ]
+  },
+  {
+   "topic": "Modal prepositions (modale Präpositionen)",
+   "tables": [
+    {
+     "title": "mit, ohne, als, wie",
+     "headers": [
+      "preposition",
+      "meaning",
+      "case",
+      "example"
+     ],
+     "rows": [
+      [
+       "mit",
+       "with, by (transport)",
+       "dative",
+       "mit dem Bus, mit meiner Kollegin"
+      ],
+      [
+       "ohne",
+       "without",
+       "accusative",
+       "Kaffee ohne Zucker, ohne meinen Mann"
+      ],
+      [
+       "als",
+       "as (job, role)",
+       "—",
+       "Ich arbeite als Krankenpfleger."
+      ],
+      [
+       "wie",
+       "like, how",
+       "—",
+       "Er ist groß wie sein Vater."
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "mit + dative",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "definite",
+       "mit dem",
+       "mit der",
+       "mit dem",
+       "mit den …n"
+      ],
+      [
+       "indefinite",
+       "mit einem",
+       "mit einer",
+       "mit einem",
+       "mit …n"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Modal verbs (Modalverben)",
+   "tables": [
+    {
+     "title": "Modal verbs in the present",
+     "headers": [
+      "",
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen",
+      "sollen",
+      "möchten"
+     ],
+     "rows": [
+      [
+       "ich",
+       "kann",
+       "muss",
+       "darf",
+       "will",
+       "soll",
+       "möchte"
+      ],
+      [
+       "du",
+       "kannst",
+       "musst",
+       "darfst",
+       "willst",
+       "sollst",
+       "möchtest"
+      ],
+      [
+       "er/sie/es",
+       "kann",
+       "muss",
+       "darf",
+       "will",
+       "soll",
+       "möchte"
+      ],
+      [
+       "wir",
+       "können",
+       "müssen",
+       "dürfen",
+       "wollen",
+       "sollen",
+       "möchten"
+      ],
+      [
+       "ihr",
+       "könnt",
+       "müsst",
+       "dürft",
+       "wollt",
+       "sollt",
+       "möchtet"
+      ],
+      [
+       "sie/Sie",
+       "können",
+       "müssen",
+       "dürfen",
+       "wollen",
+       "sollen",
+       "möchten"
+      ]
+     ],
+     "note": "ich and er have the same form and no ending."
+    },
+    {
+     "title": "Sentence bracket",
+     "headers": [
+      "position 1",
+      "modal (2)",
+      "middle",
+      "infinitive (end)"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "kann",
+       "gut",
+       "schwimmen."
+      ],
+      [
+       "Du",
+       "musst",
+       "viel Wasser",
+       "trinken."
+      ],
+      [
+       "Hier",
+       "darf",
+       "man nicht",
+       "parken."
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Meanings",
+     "headers": [
+      "verb",
+      "meaning"
+     ],
+     "rows": [
+      [
+       "können",
+       "can, be able to"
+      ],
+      [
+       "müssen",
+       "must, have to"
+      ],
+      [
+       "dürfen",
+       "may, be allowed to"
+      ],
+      [
+       "wollen",
+       "want to"
+      ],
+      [
+       "sollen",
+       "should (someone says so)"
+      ],
+      [
+       "möchten",
+       "would like to"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "The pronoun man (man)",
+   "tables": [
+    {
+     "title": "man",
+     "headers": [
+      "form",
+      "example",
+      "meaning"
+     ],
+     "rows": [
+      [
+       "man + verb in er-form",
+       "Man spricht hier Deutsch.",
+       "People speak German here."
+      ],
+      [
+       "man + modal",
+       "Hier darf man nicht parken.",
+       "You can't park here."
+      ],
+      [
+       "man + modal",
+       "Man muss eine Maske tragen.",
+       "You have to wear a mask."
+      ],
+      [
+       "question",
+       "Wie schreibt man das?",
+       "How do you spell that?"
+      ]
+     ],
+     "note": "man never changes, and the verb is always in the er-form."
+    }
+   ]
+  },
+  {
+   "topic": "Imperative (Imperativ)",
+   "tables": [
+    {
+     "title": "Imperative",
+     "headers": [
+      "infinitive",
+      "du",
+      "ihr",
+      "Sie"
+     ],
+     "rows": [
+      [
+       "kommen",
+       "Komm!",
+       "Kommt!",
+       "Kommen Sie!"
+      ],
+      [
+       "warten",
+       "Warte!",
+       "Wartet!",
+       "Warten Sie!"
+      ],
+      [
+       "nehmen",
+       "Nimm!",
+       "Nehmt!",
+       "Nehmen Sie!"
+      ],
+      [
+       "lesen",
+       "Lies!",
+       "Lest!",
+       "Lesen Sie!"
+      ],
+      [
+       "fahren",
+       "Fahr!",
+       "Fahrt!",
+       "Fahren Sie!"
+      ],
+      [
+       "aufstehen",
+       "Steh auf!",
+       "Steht auf!",
+       "Stehen Sie auf!"
+      ],
+      [
+       "sein",
+       "Sei ruhig!",
+       "Seid ruhig!",
+       "Seien Sie ruhig!"
+      ]
+     ],
+     "note": "du-form: du-verb without -st and without du. e → i stays (nimm), a → ä does not (fahr)."
+    }
+   ]
+  },
+  {
+   "topic": "Perfect tense (Perfekt)",
+   "tables": [
+    {
+     "title": "How the Perfekt is built",
+     "headers": [
+      "position 1",
+      "haben / sein (2)",
+      "middle",
+      "participle (end)"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "habe",
+       "gestern Pizza",
+       "gegessen."
+      ],
+      [
+       "Wir",
+       "sind",
+       "nach Rom",
+       "gefahren."
+      ],
+      [
+       "Er",
+       "hat",
+       "seine Mutter",
+       "angerufen."
+      ]
+     ],
+     "note": "sein for movement from A to B and change of state (gehen, fahren, kommen, aufstehen), plus sein and bleiben; haben for everything else."
+    },
+    {
+     "title": "Past participles",
+     "headers": [
+      "type",
+      "infinitive",
+      "participle"
+     ],
+     "rows": [
+      [
+       "regular: ge- … -t",
+       "machen, kaufen, arbeiten",
+       "gemacht, gekauft, gearbeitet"
+      ],
+      [
+       "irregular: ge- … -en",
+       "essen, sehen, fahren, schreiben",
+       "gegessen, gesehen, gefahren, geschrieben"
+      ],
+      [
+       "irregular, vowel change",
+       "trinken, gehen, finden",
+       "getrunken, gegangen, gefunden"
+      ],
+      [
+       "separable: prefix + ge",
+       "einkaufen, anrufen, aufstehen",
+       "eingekauft, angerufen, aufgestanden"
+      ],
+      [
+       "inseparable / -ieren: no ge-",
+       "besuchen, verstehen, studieren",
+       "besucht, verstanden, studiert"
+      ],
+      [
+       "sein / haben",
+       "sein, haben",
+       "gewesen, gehabt"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Simple past of some verbs (einige Verben im Präteritum)",
+   "tables": [
+    {
+     "title": "sein, haben, es gibt",
+     "headers": [
+      "",
+      "sein",
+      "haben"
+     ],
+     "rows": [
+      [
+       "ich",
+       "war",
+       "hatte"
+      ],
+      [
+       "du",
+       "warst",
+       "hattest"
+      ],
+      [
+       "er/sie/es",
+       "war",
+       "hatte"
+      ],
+      [
+       "wir",
+       "waren",
+       "hatten"
+      ],
+      [
+       "ihr",
+       "wart",
+       "hattet"
+      ],
+      [
+       "sie/Sie",
+       "waren",
+       "hatten"
+      ]
+     ],
+     "note": "es gibt → es gab."
+    },
+    {
+     "title": "Modal verbs in the Präteritum",
+     "headers": [
+      "",
+      "können",
+      "müssen",
+      "wollen",
+      "dürfen",
+      "sollen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "konnte",
+       "musste",
+       "wollte",
+       "durfte",
+       "sollte"
+      ],
+      [
+       "du",
+       "konntest",
+       "musstest",
+       "wolltest",
+       "durftest",
+       "solltest"
+      ],
+      [
+       "er/sie/es",
+       "konnte",
+       "musste",
+       "wollte",
+       "durfte",
+       "sollte"
+      ],
+      [
+       "wir",
+       "konnten",
+       "mussten",
+       "wollten",
+       "durften",
+       "sollten"
+      ],
+      [
+       "ihr",
+       "konntet",
+       "musstet",
+       "wolltet",
+       "durftet",
+       "solltet"
+      ],
+      [
+       "sie/Sie",
+       "konnten",
+       "mussten",
+       "wollten",
+       "durften",
+       "sollten"
+      ]
+     ],
+     "note": "No umlaut in the past: können → konnte, müssen → musste."
+    }
+   ]
+  },
+  {
+   "topic": "Place prepositions (lokale Präpositionen)",
+   "tables": [
+    {
+     "title": "Where to? Where? Where from?",
+     "headers": [
+      "",
+      "Wohin? (where to)",
+      "Wo? (where)",
+      "Woher? (where from)"
+     ],
+     "rows": [
+      [
+       "countries, cities",
+       "nach Berlin, nach Italien",
+       "in Berlin, in Italien",
+       "aus Berlin, aus Italien"
+      ],
+      [
+       "countries with article",
+       "in die Schweiz, in die USA",
+       "in der Schweiz",
+       "aus der Schweiz"
+      ],
+      [
+       "buildings, rooms",
+       "in die Schule, ins Kino",
+       "in der Schule, im Kino",
+       "aus der Schule, aus dem Kino"
+      ],
+      [
+       "people",
+       "zum Arzt, zu Anna",
+       "beim Arzt, bei Anna",
+       "vom Arzt, von Anna"
+      ],
+      [
+       "home",
+       "nach Hause",
+       "zu Hause",
+       "von zu Hause"
+      ]
+     ],
+     "note": "zu, bei, aus, von take the dative: zum = zu dem, zur = zu der, beim = bei dem, vom = von dem."
+    }
+   ]
+  },
+  {
+   "topic": "Verbs with dative and accusative object (Verben mit Dativ- und Akkusativobjekt)",
+   "tables": [
+    {
+     "title": "Person in the dative, thing in the accusative",
+     "headers": [
+      "subject",
+      "verb",
+      "dative (person)",
+      "accusative (thing)"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "schenke",
+       "meiner Mutter",
+       "Blumen."
+      ],
+      [
+       "Er",
+       "gibt",
+       "dem Kind",
+       "einen Apfel."
+      ],
+      [
+       "Wir",
+       "zeigen",
+       "den Gästen",
+       "die Stadt."
+      ],
+      [
+       "Kannst du",
+       "",
+       "mir",
+       "das Salz geben?"
+      ]
+     ],
+     "note": "Verbs: geben, schenken, zeigen, bringen, kaufen, schicken, erklären, empfehlen."
+    },
+    {
+     "title": "Dative articles and pronouns",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "definite",
+       "dem",
+       "der",
+       "dem",
+       "den …n"
+      ],
+      [
+       "indefinite / possessive",
+       "einem / meinem",
+       "einer / meiner",
+       "einem / meinem",
+       "– / meinen …n"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Personal pronouns in the dative",
+     "headers": [
+      "nominative",
+      "dative"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mir"
+      ],
+      [
+       "du",
+       "dir"
+      ],
+      [
+       "er / es",
+       "ihm"
+      ],
+      [
+       "sie",
+       "ihr"
+      ],
+      [
+       "wir",
+       "uns"
+      ],
+      [
+       "ihr",
+       "euch"
+      ],
+      [
+       "sie / Sie",
+       "ihnen / Ihnen"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Verbs with a dative object (Verben mit Dativobjekt)",
+   "tables": [
+    {
+     "title": "Verbs with only a dative object",
+     "headers": [
+      "verb",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "helfen",
+       "to help",
+       "Ich helfe dir."
+      ],
+      [
+       "danken",
+       "to thank",
+       "Wir danken Ihnen."
+      ],
+      [
+       "gefallen",
+       "to please (like)",
+       "Das Kleid gefällt mir."
+      ],
+      [
+       "gehören",
+       "to belong to",
+       "Das Auto gehört meinem Vater."
+      ],
+      [
+       "schmecken",
+       "to taste (good)",
+       "Die Suppe schmeckt mir."
+      ],
+      [
+       "passen",
+       "to fit, suit",
+       "Die Hose passt mir nicht."
+      ],
+      [
+       "gratulieren",
+       "to congratulate",
+       "Ich gratuliere dir!"
+      ],
+      [
+       "antworten",
+       "to answer",
+       "Er antwortet der Lehrerin."
+      ]
+     ],
+     "note": "With gefallen, schmecken, passen the thing is the subject: Die Schuhe gefallen mir."
+    },
+    {
+     "title": "Dative endings",
+     "headers": [
+      "",
+      "der",
+      "die",
+      "das",
+      "plural"
+     ],
+     "rows": [
+      [
+       "article",
+       "dem Mann",
+       "der Frau",
+       "dem Kind",
+       "den Kindern"
+      ],
+      [
+       "possessive",
+       "meinem Bruder",
+       "meiner Mutter",
+       "meinem Kind",
+       "meinen Eltern"
+      ]
+     ],
+     "note": "Plural dative: add -n to the noun (den Kindern), unless it ends in -n or -s."
+    }
+   ]
+  },
+  {
+   "topic": "Order of dative and accusative pronouns (Stellung von Personalpronomen)",
+   "tables": [
+    {
+     "title": "Word order",
+     "headers": [
+      "objects",
+      "order",
+      "example"
+     ],
+     "rows": [
+      [
+       "two nouns",
+       "dative → accusative",
+       "Ich gebe dem Kind den Ball."
+      ],
+      [
+       "pronoun + noun",
+       "pronoun first",
+       "Ich gebe ihm den Ball. / Ich gebe ihn dem Kind."
+      ],
+      [
+       "two pronouns",
+       "accusative → dative",
+       "Ich gebe ihn ihm."
+      ]
+     ],
+     "note": "Short before long: pronouns come before nouns; with two pronouns the accusative comes first."
+    }
+   ]
+  },
+  {
+   "topic": "Prepositions with accusative (Präpositionen mit Akkusativ)",
+   "tables": [
+    {
+     "title": "Always accusative: durch, für, gegen, ohne, um",
+     "headers": [
+      "preposition",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "durch",
+       "through",
+       "durch den Park"
+      ],
+      [
+       "für",
+       "for",
+       "ein Geschenk für meinen Bruder"
+      ],
+      [
+       "gegen",
+       "against, around (time)",
+       "gegen die Wand, gegen 8 Uhr"
+      ],
+      [
+       "ohne",
+       "without",
+       "ohne meine Brille"
+      ],
+      [
+       "um",
+       "around",
+       "um den See, um die Ecke"
+      ]
+     ],
+     "note": "Remember DOGFU: durch, ohne, gegen, für, um."
+    },
+    {
+     "title": "Accusative forms",
+     "headers": [
+      "",
+      "masculine",
+      "feminine",
+      "neuter",
+      "plural"
+     ],
+     "rows": [
+      [
+       "article",
+       "den / einen",
+       "die / eine",
+       "das / ein",
+       "die / –"
+      ],
+      [
+       "pronoun",
+       "mich, dich, ihn",
+       "sie",
+       "es",
+       "uns, euch, sie"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Prepositions with dative (Präpositionen mit Dativ)",
+   "tables": [
+    {
+     "title": "Always dative: aus, bei, mit, nach, seit, von, zu, gegenüber",
+     "headers": [
+      "preposition",
+      "meaning",
+      "example"
+     ],
+     "rows": [
+      [
+       "aus",
+       "from, out of",
+       "aus der Schweiz, aus dem Haus"
+      ],
+      [
+       "bei",
+       "at, near",
+       "beim Arzt, bei meiner Tante"
+      ],
+      [
+       "mit",
+       "with, by",
+       "mit dem Bus"
+      ],
+      [
+       "nach",
+       "after, to (cities)",
+       "nach dem Essen, nach Berlin"
+      ],
+      [
+       "seit",
+       "since, for",
+       "seit einem Jahr"
+      ],
+      [
+       "von",
+       "from, of",
+       "von der Arbeit, ein Freund von mir"
+      ],
+      [
+       "zu",
+       "to",
+       "zum Bahnhof, zur Schule"
+      ],
+      [
+       "gegenüber",
+       "opposite",
+       "gegenüber dem Bahnhof"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Contractions",
+     "headers": [
+      "long form",
+      "short form"
+     ],
+     "rows": [
+      [
+       "zu dem",
+       "zum"
+      ],
+      [
+       "zu der",
+       "zur"
+      ],
+      [
+       "bei dem",
+       "beim"
+      ],
+      [
+       "von dem",
+       "vom"
+      ]
+     ],
+     "note": ""
+    }
+   ]
+  },
+  {
+   "topic": "Two-way prepositions (Wechselpräpositionen)",
+   "tables": [
+    {
+     "title": "in, an, auf, über, unter, vor, hinter, neben, zwischen",
+     "headers": [
+      "question",
+      "case",
+      "example"
+     ],
+     "rows": [
+      [
+       "Wohin? (movement to a place)",
+       "accusative",
+       "Ich gehe in den Park. Ich lege das Buch auf den Tisch."
+      ],
+      [
+       "Wo? (position)",
+       "dative",
+       "Ich bin im Park. Das Buch liegt auf dem Tisch."
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "title": "Prepositions and meanings",
+     "headers": [
+      "preposition",
+      "meaning",
+      "Wohin?",
+      "Wo?"
+     ],
+     "rows": [
+      [
+       "in",
+       "in, into",
+       "in die Küche",
+       "in der Küche"
+      ],
+      [
+       "an",
+       "on (vertical), at",
+       "an die Wand",
+       "an der Wand"
+      ],
+      [
+       "auf",
+       "on (horizontal)",
+       "auf den Tisch",
+       "auf dem Tisch"
+      ],
+      [
+       "über",
+       "above, over",
+       "über das Sofa",
+       "über dem Sofa"
+      ],
+      [
+       "unter",
+       "under",
+       "unter das Bett",
+       "unter dem Bett"
+      ],
+      [
+       "vor",
+       "in front of",
+       "vor das Haus",
+       "vor dem Haus"
+      ],
+      [
+       "hinter",
+       "behind",
+       "hinter den Schrank",
+       "hinter dem Schrank"
+      ],
+      [
+       "neben",
+       "next to",
+       "neben die Tür",
+       "neben der Tür"
+      ],
+      [
+       "zwischen",
+       "between",
+       "zwischen die Stühle",
+       "zwischen den Stühlen"
+      ]
+     ],
+     "note": "in das → ins, in dem → im, an das → ans, an dem → am."
+    }
+   ]
+  },
+  {
+   "topic": "Verbs for positions and directions (Verben für Positionen und Richtungen)",
+   "tables": [
+    {
+     "title": "Put somewhere (Wohin? + accusative) / be somewhere (Wo? + dative)",
+     "headers": [
+      "movement (regular)",
+      "position (irregular)",
+      "example"
+     ],
+     "rows": [
+      [
+       "stellen – stellte – hat gestellt",
+       "stehen – hat gestanden",
+       "Ich stelle die Flasche auf den Tisch. – Sie steht auf dem Tisch."
+      ],
+      [
+       "legen – hat gelegt",
+       "liegen – hat gelegen",
+       "Ich lege das Buch auf das Bett. – Es liegt auf dem Bett."
+      ],
+      [
+       "setzen – hat gesetzt",
+       "sitzen – hat gesessen",
+       "Ich setze das Kind auf den Stuhl. – Es sitzt auf dem Stuhl."
+      ],
+      [
+       "hängen – hat gehängt",
+       "hängen – hat gehangen",
+       "Ich hänge das Bild an die Wand. – Es hängt an der Wand."
+      ]
+     ],
+     "note": "stellen/stehen: upright; legen/liegen: flat; setzen/sitzen: sitting; hängen: hanging."
+    }
+   ]
+  }
+ ]
+}

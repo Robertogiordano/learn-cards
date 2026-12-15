@@ -63,7 +63,7 @@ struct GrammarView: View {
                         Text("Chapter \(chapter.number) · \(chapter.title)")
                     } footer: {
                         if chapter.number == 1 {
-                            Text("Every lesson of the course is ready, also offline. Only the exercises with your words are written by the AI.")
+                            Text("Every lesson of the course is ready, also offline, with 12 ready-made exercises and quick-reference tables (⊞ at the top). Only the exercises with your words are written by the AI.")
                         }
                     }
                 }
@@ -93,6 +93,13 @@ struct GrammarView: View {
                 GrammarPillView(pillID: id)
             }
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    NavigationLink {
+                        GrammarCourseTablesView(course: course, lessons: coursePills.mapValues(\.lesson))
+                    } label: {
+                        Label("All tables", systemImage: "tablecells")
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Button {
                         isCreating = true
@@ -436,6 +443,10 @@ struct GrammarPillView: View {
     @State private var isGenerating = false
     @State private var errorMessage: String?
     @State private var confirmsDelete = false
+    /// The round on screen uses the ready-made exercises, so "New exercises" draws more of them.
+    @State private var practisesOffline = false
+    /// The last ready-made round, so the next one avoids repeating it.
+    @State private var lastOfflineRound: [GrammarTask] = []
 
     var body: some View {
         if let pill = store.pill(pillID) {
@@ -482,6 +493,18 @@ struct GrammarPillView: View {
                                color: pill.lessonCompleted ? .secondary : .purple)
                 }
                 .buttonStyle(.plain)
+
+                if !readyMade(pill).isEmpty {
+                    Button {
+                        practiceOffline(pill)
+                    } label: {
+                        ActionCard(icon: "square.stack.3d.up.fill",
+                                   title: "Ready-made exercises",
+                                   subtitle: "\(readyMade(pill).count) exercises · works offline, with common words",
+                                   color: pill.lessonCompleted ? .purple : .secondary)
+                    }
+                    .buttonStyle(.plain)
+                }
 
                 Button {
                     practice(pill, fresh: pill.exercises.isEmpty)
@@ -552,6 +575,18 @@ struct GrammarPillView: View {
                 }
             }
 
+            if !GrammarPracticeLibrary.allTables(for: pill.topic, lesson: pill.lesson).isEmpty {
+                Section {
+                    NavigationLink {
+                        GrammarTopicTablesView(topic: pill.topic, lesson: pill.lesson)
+                    } label: {
+                        Label("All tables at a glance", systemImage: "tablecells")
+                    }
+                } footer: {
+                    Text(GrammarPracticeLibrary.allTables(for: pill.topic, lesson: pill.lesson).map(\.title).joined(separator: " · "))
+                }
+            }
+
             Section("Cheat sheet") {
                 ForEach(Array(pill.lesson.cards.enumerated()), id: \.offset) { _, card in
                     DisclosureGroup(card.title.isEmpty ? "Card" : card.title) {
@@ -587,7 +622,13 @@ struct GrammarPillView: View {
                 // Opening the exercises while the lesson is still closing fails: wait a moment.
                 Task { @MainActor in
                     try? await Task.sleep(for: .milliseconds(450))
-                    if let current = store.pill(pillID) { practice(current, fresh: current.exercises.isEmpty) }
+                    guard let current = store.pill(pillID) else { return }
+                    // Without a key or AI exercises yet, the ready-made ones follow the lesson.
+                    if current.exercises.isEmpty, Secrets.openRouterKey == nil, !readyMade(current).isEmpty {
+                        practiceOffline(current)
+                    } else {
+                        practice(current, fresh: current.exercises.isEmpty)
+                    }
                 }
             }
         }
@@ -595,7 +636,12 @@ struct GrammarPillView: View {
             GrammarPracticeView(pill: pill) {
                 Task { @MainActor in
                     try? await Task.sleep(for: .milliseconds(450))
-                    if let current = store.pill(pillID) { practice(current, fresh: true) }
+                    guard let current = store.pill(pillID) else { return }
+                    if practisesOffline {
+                        practiceOffline(current)
+                    } else {
+                        practice(current, fresh: true)
+                    }
                 }
             }
         }
@@ -607,14 +653,36 @@ struct GrammarPillView: View {
         return "Uses up to \(GrammarVocabulary.limits.values.reduce(0, +)) of your \(total) words, verbs and phrases, the ones you already practised first."
     }
 
+    private func readyMade(_ pill: GrammarPill) -> [GrammarTask] {
+        GrammarPracticeLibrary.exercises(for: pill.topic)
+    }
+
+    /// A round of the ready-made exercises: no model, no network. Recent mistakes come back first.
+    /// The round is played from a copy of the pill, so the exercises written with your words stay;
+    /// the score and the mistakes still count for the pill.
+    private func practiceOffline(_ pill: GrammarPill) {
+        var rng = SystemRandomNumberGenerator()
+        let round = GrammarPracticeLibrary.round(from: readyMade(pill), previous: lastOfflineRound,
+                                                 mistakes: pill.mistakes, using: &rng)
+        guard !round.isEmpty else { return }
+        errorMessage = nil
+        practisesOffline = true
+        lastOfflineRound = round
+        var copy = pill
+        copy.exercises = round
+        practicePill = copy
+    }
+
     /// Starts the current set, or asks the model for a new one first.
     private func practice(_ pill: GrammarPill, fresh: Bool) {
         guard fresh else {
+            practisesOffline = false
             practicePill = pill
             return
         }
         guard let key = Secrets.openRouterKey else {
             errorMessage = OpenRouterClient.ClientError.missingAPIKey.localizedDescription
+                + (readyMade(pill).isEmpty ? "" : " The ready-made exercises work without it.")
             return
         }
         isGenerating = true
@@ -626,6 +694,7 @@ struct GrammarPillView: View {
                 let exercises = try await OpenRouterClient(apiKey: key, model: OpenRouterModels.grammarModel())
                     .grammarExercises(pill: pill, vocabulary: vocabulary)
                 store.update(pill.id) { $0.exercises = exercises }
+                practisesOffline = false
                 practicePill = store.pill(pill.id)
             } catch {
                 errorMessage = error.localizedDescription

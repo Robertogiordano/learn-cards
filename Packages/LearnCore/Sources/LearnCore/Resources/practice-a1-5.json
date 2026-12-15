@@ -1,0 +1,337 @@
+{
+ "topics": [
+  {
+   "topic": "Possessive articles (Possessivartikel)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Das ist ___ Schwester. (ich)",
+     "options": [
+      "meinen",
+      "mein",
+      "meine"
+     ],
+     "answers": [
+      "meine"
+     ],
+     "english": "That's my sister.",
+     "explanation": "die Schwester → meine."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ist das ___ Auto? (du)",
+     "options": [
+      "deine",
+      "deinen",
+      "dein"
+     ],
+     "answers": [
+      "dein"
+     ],
+     "english": "Is that your car?",
+     "explanation": "das Auto → dein."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Paul sucht ___ Schlüssel.",
+     "options": [
+      "sein",
+      "ihren",
+      "seinen"
+     ],
+     "answers": [
+      "seinen"
+     ],
+     "english": "Paul is looking for his key.",
+     "explanation": "Paul → sein; der Schlüssel, accusative → seinen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Anna ruft ___ Mutter an.",
+     "options": [
+      "seine",
+      "ihre",
+      "ihren"
+     ],
+     "answers": [
+      "ihre"
+     ],
+     "english": "Anna calls her mother.",
+     "explanation": "Anna → ihr; die Mutter → ihre."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Herr Lang, wie ist ___ Telefonnummer?",
+     "options": [
+      "Ihre",
+      "deine",
+      "ihre"
+     ],
+     "answers": [
+      "Ihre"
+     ],
+     "english": "Mr Lang, what is your phone number?",
+     "explanation": "Polite: Ihr with a capital I."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir lieben ___ Hund. (wir)",
+     "answers": [
+      "unseren",
+      "unsren"
+     ],
+     "english": "We love our dog.",
+     "explanation": "der Hund, accusative → unseren."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Kinder, wo ist ___ Lehrerin? (ihr)",
+     "answers": [
+      "eure"
+     ],
+     "english": "Children, where is your teacher?",
+     "explanation": "euer + e → eure."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Lisa und Ben besuchen ___ Eltern. (they)",
+     "answers": [
+      "ihre"
+     ],
+     "english": "Lisa and Ben visit their parents.",
+     "explanation": "they → ihr; plural → ihre."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich habe ___ Handy vergessen. (ich)",
+     "answers": [
+      "mein"
+     ],
+     "english": "I forgot my mobile.",
+     "explanation": "das Handy, accusative → mein."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer with sein/ihr: Wessen Tasche ist das? (Maria)",
+     "answers": [
+      "Das ist ihre Tasche."
+     ],
+     "english": "That's her bag.",
+     "explanation": "Maria → ihr; die Tasche → ihre."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the person and the possessive",
+     "pairs": [
+      {
+       "left": "ich",
+       "right": "mein"
+      },
+      {
+       "left": "du",
+       "right": "dein"
+      },
+      {
+       "left": "er",
+       "right": "sein"
+      },
+      {
+       "left": "wir",
+       "right": "unser"
+      },
+      {
+       "left": "ihr",
+       "right": "euer"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "prompt": "mein, meine or meinen? (accusative)",
+     "pairs": [
+      {
+       "left": "Ich suche ___ Pass.",
+       "right": "meinen"
+      },
+      {
+       "left": "Ich suche ___ Brille.",
+       "right": "meine"
+      },
+      {
+       "left": "Ich suche ___ Buch.",
+       "right": "mein"
+      },
+      {
+       "left": "Ich suche ___ Schuhe.",
+       "right": "meine"
+      },
+      {
+       "left": "Ich suche ___ Mantel.",
+       "right": "meinen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Modal prepositions (modale Präpositionen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich fahre ___ dem Fahrrad zur Arbeit.",
+     "options": [
+      "ohne",
+      "als",
+      "mit"
+     ],
+     "answers": [
+      "mit"
+     ],
+     "english": "I go to work by bike.",
+     "explanation": "Transport: mit + dative."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke Kaffee ___ Milch.",
+     "options": [
+      "ohne",
+      "als",
+      "wie"
+     ],
+     "answers": [
+      "ohne"
+     ],
+     "english": "I drink coffee without milk.",
+     "explanation": "ohne = without."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie arbeitet ___ Ärztin.",
+     "options": [
+      "als",
+      "mit",
+      "wie"
+     ],
+     "answers": [
+      "als"
+     ],
+     "english": "She works as a doctor.",
+     "explanation": "Job or role: als."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er singt ___ ein Profi.",
+     "options": [
+      "wie",
+      "mit",
+      "als"
+     ],
+     "answers": [
+      "wie"
+     ],
+     "english": "He sings like a pro.",
+     "explanation": "Comparison: wie."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich komme mit ___ Kollegin.",
+     "options": [
+      "meine",
+      "meinen",
+      "meiner"
+     ],
+     "answers": [
+      "meiner"
+     ],
+     "english": "I'm coming with my colleague.",
+     "explanation": "mit + dative, feminine → meiner."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir fahren mit ___ Zug. (der)",
+     "answers": [
+      "dem"
+     ],
+     "english": "We go by train.",
+     "explanation": "mit + dative: der Zug → dem Zug."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich gehe nie ohne ___ Handy aus dem Haus. (mein)",
+     "answers": [
+      "mein"
+     ],
+     "english": "I never leave home without my phone.",
+     "explanation": "ohne + accusative, das Handy → mein."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er fährt mit ___ U-Bahn. (die)",
+     "answers": [
+      "der"
+     ],
+     "english": "He takes the underground.",
+     "explanation": "mit + dative: die → der."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say it with als: Ich bin Kellner im Hotel Sonne.",
+     "answers": [
+      "Ich arbeite als Kellner im Hotel Sonne."
+     ],
+     "english": "I work as a waiter in the Hotel Sonne.",
+     "explanation": "Job with arbeiten: als."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the question and the answer",
+     "pairs": [
+      {
+       "left": "Wie fährst du?",
+       "right": "Mit dem Auto."
+      },
+      {
+       "left": "Wie trinkst du Tee?",
+       "right": "Ohne Zucker."
+      },
+      {
+       "left": "Als was arbeitest du?",
+       "right": "Als Lehrerin."
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich fahre jeden Tag mit dem Bus."
+     ],
+     "english": "I take the bus every day.",
+     "explanation": "mit dem Bus."
+    },
+    {
+     "kind": "sort",
+     "prompt": "mit or ohne?",
+     "pairs": [
+      {
+       "left": "Pizza ___ Fleisch (vegetarian)",
+       "right": "ohne"
+      },
+      {
+       "left": "Kaffee ___ Milch (with milk)",
+       "right": "mit"
+      },
+      {
+       "left": "___ dem Taxi fahren",
+       "right": "mit"
+      },
+      {
+       "left": "ein Tag ___ Stress (relaxed)",
+       "right": "ohne"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

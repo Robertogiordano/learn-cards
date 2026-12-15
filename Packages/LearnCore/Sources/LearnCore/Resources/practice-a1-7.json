@@ -1,0 +1,477 @@
+{
+ "topics": [
+  {
+   "topic": "Perfect tense (Perfekt)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ gestern Fußball gespielt.",
+     "options": [
+      "bin",
+      "hat",
+      "habe"
+     ],
+     "answers": [
+      "habe"
+     ],
+     "english": "I played football yesterday.",
+     "explanation": "spielen: haben."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir ___ nach Wien gefahren.",
+     "options": [
+      "sind",
+      "haben",
+      "seid"
+     ],
+     "answers": [
+      "sind"
+     ],
+     "english": "We went to Vienna.",
+     "explanation": "Movement: sein."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ um 6 Uhr aufgestanden.",
+     "options": [
+      "ist",
+      "sind",
+      "hat"
+     ],
+     "answers": [
+      "ist"
+     ],
+     "english": "He got up at 6.",
+     "explanation": "aufstehen: change of state → sein."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Was hast du gestern ___?",
+     "options": [
+      "gemacht",
+      "machte",
+      "gemachen"
+     ],
+     "answers": [
+      "gemacht"
+     ],
+     "english": "What did you do yesterday?",
+     "explanation": "machen → gemacht."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe ein Buch ___.",
+     "options": [
+      "gelest",
+      "gelesen",
+      "lesen"
+     ],
+     "answers": [
+      "gelesen"
+     ],
+     "english": "I read a book.",
+     "explanation": "lesen → gelesen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie hat ihre Oma ___. (besuchen)",
+     "answers": [
+      "besucht"
+     ],
+     "english": "She visited her grandma.",
+     "explanation": "be- verbs: no ge-."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir haben im Supermarkt ___. (einkaufen)",
+     "answers": [
+      "eingekauft"
+     ],
+     "english": "We went shopping at the supermarket.",
+     "explanation": "Separable: ein + ge + kauft."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich habe in Bologna Medizin ___. (studieren)",
+     "answers": [
+      "studiert"
+     ],
+     "english": "I studied medicine in Bologna.",
+     "explanation": "-ieren: no ge-."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Seid ihr gestern ins Kino ___? (gehen)",
+     "answers": [
+      "gegangen"
+     ],
+     "english": "Did you go to the cinema yesterday?",
+     "explanation": "gehen → gegangen, with sein."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Put it in the Perfekt: Ich trinke einen Kaffee.",
+     "answers": [
+      "Ich habe einen Kaffee getrunken."
+     ],
+     "english": "I drank a coffee.",
+     "explanation": "trinken → getrunken, with haben."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Put it in the Perfekt: Er kommt spät nach Hause.",
+     "answers": [
+      "Er ist spät nach Hause gekommen."
+     ],
+     "english": "He came home late.",
+     "explanation": "kommen → gekommen, with sein."
+    },
+    {
+     "kind": "sort",
+     "prompt": "haben or sein?",
+     "pairs": [
+      {
+       "left": "fahren",
+       "right": "sein"
+      },
+      {
+       "left": "essen",
+       "right": "haben"
+      },
+      {
+       "left": "gehen",
+       "right": "sein"
+      },
+      {
+       "left": "schlafen",
+       "right": "haben"
+      },
+      {
+       "left": "bleiben",
+       "right": "sein"
+      },
+      {
+       "left": "kaufen",
+       "right": "haben"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Simple past of some verbs (einige Verben im Präteritum)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Gestern ___ ich krank.",
+     "options": [
+      "bin",
+      "war",
+      "hatte"
+     ],
+     "answers": [
+      "war"
+     ],
+     "english": "Yesterday I was ill.",
+     "explanation": "sein → ich war."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir ___ keine Zeit.",
+     "options": [
+      "haben",
+      "waren",
+      "hatten"
+     ],
+     "answers": [
+      "hatten"
+     ],
+     "english": "We had no time.",
+     "explanation": "haben → wir hatten."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wo ___ du am Wochenende?",
+     "options": [
+      "warst",
+      "war",
+      "wart"
+     ],
+     "answers": [
+      "warst"
+     ],
+     "english": "Where were you at the weekend?",
+     "explanation": "du warst."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Im Hotel ___ es keinen Pool.",
+     "options": [
+      "gibt",
+      "gebt",
+      "gab"
+     ],
+     "answers": [
+      "gab"
+     ],
+     "english": "There was no pool in the hotel.",
+     "explanation": "es gibt → es gab."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ nicht kommen, ich war krank.",
+     "options": [
+      "kann",
+      "konntet",
+      "konnte"
+     ],
+     "answers": [
+      "konnte"
+     ],
+     "english": "I couldn't come, I was ill.",
+     "explanation": "können → ich konnte."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ gestern lange arbeiten. (müssen)",
+     "answers": [
+      "musste"
+     ],
+     "english": "He had to work late yesterday.",
+     "explanation": "müssen → er musste."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ihr ___ in Paris, oder? (sein)",
+     "answers": [
+      "wart"
+     ],
+     "english": "You were in Paris, weren't you?",
+     "explanation": "ihr wart."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Als Kind ___ ich Ärztin werden. (wollen)",
+     "answers": [
+      "wollte"
+     ],
+     "english": "As a child I wanted to be a doctor.",
+     "explanation": "wollen → ich wollte."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie ___ einen Hund. (they, haben)",
+     "answers": [
+      "hatten"
+     ],
+     "english": "They had a dog.",
+     "explanation": "sie hatten."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Put it in the past: Ich habe Hunger.",
+     "answers": [
+      "Ich hatte Hunger."
+     ],
+     "english": "I was hungry.",
+     "explanation": "habe → hatte."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Put it in the past: Das Wetter ist schön.",
+     "answers": [
+      "Das Wetter war schön."
+     ],
+     "english": "The weather was nice.",
+     "explanation": "ist → war."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match present and past",
+     "pairs": [
+      {
+       "left": "ich bin",
+       "right": "ich war"
+      },
+      {
+       "left": "ich habe",
+       "right": "ich hatte"
+      },
+      {
+       "left": "es gibt",
+       "right": "es gab"
+      },
+      {
+       "left": "ich kann",
+       "right": "ich konnte"
+      },
+      {
+       "left": "ich muss",
+       "right": "ich musste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Place prepositions (lokale Präpositionen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich fahre morgen ___ Hamburg.",
+     "options": [
+      "nach",
+      "zu",
+      "in"
+     ],
+     "answers": [
+      "nach"
+     ],
+     "english": "I'm going to Hamburg tomorrow.",
+     "explanation": "Cities: nach."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir fliegen ___ die Türkei.",
+     "options": [
+      "zu",
+      "nach",
+      "in"
+     ],
+     "answers": [
+      "in"
+     ],
+     "english": "We're flying to Turkey.",
+     "explanation": "Country with article: in die."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich gehe ___ Arzt.",
+     "options": [
+      "nach",
+      "beim",
+      "zum"
+     ],
+     "answers": [
+      "zum"
+     ],
+     "english": "I'm going to the doctor.",
+     "explanation": "To a person: zu + dem = zum."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich bin ___ Arzt.",
+     "options": [
+      "im",
+      "beim",
+      "zum"
+     ],
+     "answers": [
+      "beim"
+     ],
+     "english": "I'm at the doctor's.",
+     "explanation": "At a person's: bei + dem = beim."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie kommt ___ Brasilien.",
+     "options": [
+      "nach",
+      "von",
+      "aus"
+     ],
+     "answers": [
+      "aus"
+     ],
+     "english": "She comes from Brazil.",
+     "explanation": "Countries: aus."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Am Abend gehe ich nach ___.",
+     "answers": [
+      "Hause"
+     ],
+     "english": "In the evening I go home.",
+     "explanation": "Where to: nach Hause."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Heute arbeite ich zu ___.",
+     "answers": [
+      "Hause"
+     ],
+     "english": "Today I work at home.",
+     "explanation": "Where: zu Hause."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich komme gerade ___ der Arbeit. (from)",
+     "answers": [
+      "von"
+     ],
+     "english": "I'm just coming from work.",
+     "explanation": "von der Arbeit."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir wohnen ___ der Schweiz.",
+     "answers": [
+      "in"
+     ],
+     "english": "We live in Switzerland.",
+     "explanation": "Where: in der Schweiz."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Am Samstag fahre ich ___ meiner Schwester. (to)",
+     "answers": [
+      "zu"
+     ],
+     "english": "On Saturday I go to my sister's.",
+     "explanation": "People: zu."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Wohin, wo or woher?",
+     "pairs": [
+      {
+       "left": "nach Spanien",
+       "right": "wohin"
+      },
+      {
+       "left": "in Spanien",
+       "right": "wo"
+      },
+      {
+       "left": "aus Spanien",
+       "right": "woher"
+      },
+      {
+       "left": "zum Bahnhof",
+       "right": "wohin"
+      },
+      {
+       "left": "beim Friseur",
+       "right": "wo"
+      },
+      {
+       "left": "vom Bäcker",
+       "right": "woher"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer: Woher kommst du? (Italien)",
+     "answers": [
+      "Ich komme aus Italien."
+     ],
+     "english": "I come from Italy.",
+     "explanation": "Woher → aus."
+    }
+   ]
+  }
+ ]
+}

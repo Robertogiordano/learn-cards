@@ -1,0 +1,457 @@
+{
+ "topics": [
+  {
+   "topic": "Verbs with dative and accusative object (Verben mit Dativ- und Akkusativobjekt)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich schenke ___ Vater ein Buch.",
+     "options": [
+      "meinen",
+      "meinem",
+      "mein"
+     ],
+     "answers": [
+      "meinem"
+     ],
+     "english": "I give my father a book.",
+     "explanation": "Person in the dative: meinem Vater."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er gibt ___ Frau eine Rose.",
+     "options": [
+      "die",
+      "den",
+      "der"
+     ],
+     "answers": [
+      "der"
+     ],
+     "english": "He gives the woman a rose.",
+     "explanation": "die Frau → der Frau (dative)."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Kannst du ___ das Foto zeigen?",
+     "options": [
+      "mich",
+      "ich",
+      "mir"
+     ],
+     "answers": [
+      "mir"
+     ],
+     "english": "Can you show me the photo?",
+     "explanation": "ich → mir."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir kaufen ___ Kindern ein Eis.",
+     "options": [
+      "dem",
+      "die",
+      "den"
+     ],
+     "answers": [
+      "den"
+     ],
+     "english": "We buy the children an ice cream.",
+     "explanation": "Plural dative: den Kindern."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich bringe ___ einen Kaffee. (him)",
+     "options": [
+      "ihm",
+      "er",
+      "ihn"
+     ],
+     "answers": [
+      "ihm"
+     ],
+     "english": "I'll bring him a coffee.",
+     "explanation": "er → ihm."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Was schenkst du ___ Freundin? (deine)",
+     "answers": [
+      "deiner"
+     ],
+     "english": "What are you giving your girlfriend?",
+     "explanation": "Feminine dative: deiner."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Kellner bringt ___ Gast die Rechnung. (der)",
+     "answers": [
+      "dem"
+     ],
+     "english": "The waiter brings the guest the bill.",
+     "explanation": "der Gast → dem Gast."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich erkläre ___ die Aufgabe. (you, du)",
+     "answers": [
+      "dir"
+     ],
+     "english": "I'll explain the task to you.",
+     "explanation": "du → dir."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir schicken ___ eine Postkarte. (them)",
+     "answers": [
+      "ihnen"
+     ],
+     "english": "We send them a postcard.",
+     "explanation": "sie (they) → ihnen."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich schenke meiner Schwester eine Tasche."
+     ],
+     "english": "I give my sister a bag.",
+     "explanation": "Dative before accusative."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Add the person: Er zeigt das Zimmer. (der Gast)",
+     "answers": [
+      "Er zeigt dem Gast das Zimmer."
+     ],
+     "english": "He shows the guest the room.",
+     "explanation": "Dative noun before accusative noun."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match nominative and dative",
+     "pairs": [
+      {
+       "left": "ich",
+       "right": "mir"
+      },
+      {
+       "left": "du",
+       "right": "dir"
+      },
+      {
+       "left": "er",
+       "right": "ihm"
+      },
+      {
+       "left": "sie (she)",
+       "right": "ihr"
+      },
+      {
+       "left": "wir",
+       "right": "uns"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Verbs with a dative object (Verben mit Dativobjekt)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Kannst du ___ helfen?",
+     "options": [
+      "ich",
+      "mich",
+      "mir"
+     ],
+     "answers": [
+      "mir"
+     ],
+     "english": "Can you help me?",
+     "explanation": "helfen + dative: mir."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Jacke gefällt ___. (him)",
+     "options": [
+      "ihn",
+      "er",
+      "ihm"
+     ],
+     "answers": [
+      "ihm"
+     ],
+     "english": "He likes the jacket.",
+     "explanation": "gefallen + dative: ihm."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Handy gehört ___ Schwester.",
+     "options": [
+      "meinem",
+      "meiner",
+      "meine"
+     ],
+     "answers": [
+      "meiner"
+     ],
+     "english": "The phone belongs to my sister.",
+     "explanation": "gehören + dative, feminine → meiner."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Schuhe ___ mir gut.",
+     "options": [
+      "passen",
+      "passe",
+      "passt"
+     ],
+     "answers": [
+      "passen"
+     ],
+     "english": "The shoes fit me well.",
+     "explanation": "Subject = die Schuhe (plural): passen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Schmeckt ___ der Kuchen?",
+     "options": [
+      "dir",
+      "du",
+      "dich"
+     ],
+     "answers": [
+      "dir"
+     ],
+     "english": "Do you like the cake?",
+     "explanation": "schmecken + dative: dir."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir danken ___ für die Einladung. (Sie)",
+     "answers": [
+      "Ihnen"
+     ],
+     "english": "We thank you for the invitation.",
+     "explanation": "Polite dative: Ihnen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich gratuliere ___ zum Geburtstag! (du)",
+     "answers": [
+      "dir"
+     ],
+     "english": "Happy birthday to you!",
+     "explanation": "gratulieren + dative."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das Fahrrad gehört ___ Kindern. (die)",
+     "answers": [
+      "den"
+     ],
+     "english": "The bike belongs to the children.",
+     "explanation": "Plural dative: den Kindern."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Hose gefällt ___ Mann. (mein)",
+     "answers": [
+      "meinem"
+     ],
+     "english": "My husband likes the trousers.",
+     "explanation": "Masculine dative: meinem."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say it with gefallen: Ich mag den Film.",
+     "answers": [
+      "Der Film gefällt mir."
+     ],
+     "english": "I like the film.",
+     "explanation": "The film is the subject, I am the dative."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say it with gehören: Das ist Pauls Buch. (er)",
+     "answers": [
+      "Das Buch gehört ihm."
+     ],
+     "english": "The book belongs to him.",
+     "explanation": "gehören + dative: ihm."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the sentence halves",
+     "pairs": [
+      {
+       "left": "Das Essen schmeckt",
+       "right": "mir sehr gut."
+      },
+      {
+       "left": "Ich helfe",
+       "right": "meiner Nachbarin."
+      },
+      {
+       "left": "Das Kleid passt",
+       "right": "ihr nicht."
+      },
+      {
+       "left": "Wir danken",
+       "right": "euch!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Order of dative and accusative pronouns (Stellung von Personalpronomen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich schenke ___. (das Buch, my brother)",
+     "options": [
+      "meinem Bruder das Buch",
+      "meinen Bruder das Buch",
+      "das Buch meinem Bruder"
+     ],
+     "answers": [
+      "meinem Bruder das Buch"
+     ],
+     "english": "I give my brother the book.",
+     "explanation": "Two nouns: dative first."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich gebe ___. (it = der Schlüssel, you)",
+     "options": [
+      "dir ihn",
+      "ihm dich",
+      "ihn dir"
+     ],
+     "answers": [
+      "ihn dir"
+     ],
+     "english": "I give it to you.",
+     "explanation": "Two pronouns: accusative first."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Kannst du ___ zeigen? (me, die Fotos)",
+     "options": [
+      "mich die Fotos",
+      "mir die Fotos",
+      "die Fotos mir"
+     ],
+     "answers": [
+      "mir die Fotos"
+     ],
+     "english": "Can you show me the photos?",
+     "explanation": "Pronoun before noun."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er bringt ___. (es = das Paket, the neighbour)",
+     "options": [
+      "dem Nachbarn es",
+      "es den Nachbarn",
+      "es dem Nachbarn"
+     ],
+     "answers": [
+      "es dem Nachbarn"
+     ],
+     "english": "He brings it to the neighbour.",
+     "explanation": "Pronoun before noun."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich gebe ihn dir morgen."
+     ],
+     "english": "I'll give it to you tomorrow.",
+     "explanation": "Accusative pronoun, then dative pronoun."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wir schenken unserer Mutter einen Schal."
+     ],
+     "english": "We give our mother a scarf.",
+     "explanation": "Dative noun before accusative noun."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Zeigst du mir dein Zimmer?"
+     ],
+     "english": "Will you show me your room?",
+     "explanation": "Pronoun before noun."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace the thing with a pronoun: Ich gebe dem Kind den Ball.",
+     "answers": [
+      "Ich gebe ihn dem Kind."
+     ],
+     "english": "I give it to the child.",
+     "explanation": "The pronoun moves before the noun."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace both with pronouns: Ich gebe dem Kind den Ball.",
+     "answers": [
+      "Ich gebe ihn ihm."
+     ],
+     "english": "I give it to him.",
+     "explanation": "Two pronouns: accusative before dative."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace the person with a pronoun: Sie schickt ihrer Freundin eine Karte. (her)",
+     "answers": [
+      "Sie schickt ihr eine Karte."
+     ],
+     "english": "She sends her a card.",
+     "explanation": "Pronoun before noun."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is right?",
+     "options": [
+      "Ich erkläre es dir.",
+      "Ich erkläre dir es.",
+      "Ich erkläre es dich."
+     ],
+     "answers": [
+      "Ich erkläre es dir."
+     ],
+     "english": "I'll explain it to you.",
+     "explanation": "Accusative pronoun first."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Which comes first?",
+     "pairs": [
+      {
+       "left": "two nouns",
+       "right": "dative"
+      },
+      {
+       "left": "two pronouns",
+       "right": "accusative"
+      },
+      {
+       "left": "pronoun + noun",
+       "right": "pronoun"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "topics": [
+  {
+   "topic": "Modal verbs (Modalverben)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ nicht schwimmen.",
+     "options": [
+      "kannst",
+      "können",
+      "kann"
+     ],
+     "answers": [
+      "kann"
+     ],
+     "english": "I can't swim.",
+     "explanation": "ich kann."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Du ___ mehr schlafen.",
+     "options": [
+      "müsst",
+      "musst",
+      "muss"
+     ],
+     "answers": [
+      "musst"
+     ],
+     "english": "You must sleep more.",
+     "explanation": "du musst."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hier ___ man nicht rauchen.",
+     "options": [
+      "dürfen",
+      "darf",
+      "darfst"
+     ],
+     "answers": [
+      "darf"
+     ],
+     "english": "You can't smoke here.",
+     "explanation": "man darf."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir ___ ins Kino gehen.",
+     "options": [
+      "will",
+      "wollen",
+      "wollt"
+     ],
+     "answers": [
+      "wollen"
+     ],
+     "english": "We want to go to the cinema.",
+     "explanation": "wir wollen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ihr ___ die Tabletten nehmen.",
+     "options": [
+      "soll",
+      "sollen",
+      "sollt"
+     ],
+     "answers": [
+      "sollt"
+     ],
+     "english": "You (all) should take the tablets.",
+     "explanation": "ihr sollt."
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ du mir helfen? (können)",
+     "answers": [
+      "Kannst"
+     ],
+     "english": "Can you help me?",
+     "explanation": "du kannst."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er ___ heute lange arbeiten. (müssen)",
+     "answers": [
+      "muss"
+     ],
+     "english": "He has to work late today.",
+     "explanation": "er muss."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ einen Tee, bitte. (möchten)",
+     "answers": [
+      "möchte"
+     ],
+     "english": "I'd like a tea, please.",
+     "explanation": "ich möchte."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich muss heute zum Arzt gehen.",
+      "Heute muss ich zum Arzt gehen."
+     ],
+     "english": "I have to go to the doctor today.",
+     "explanation": "Modal second, infinitive at the end."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Kannst du gut kochen?"
+     ],
+     "english": "Can you cook well?",
+     "explanation": "Question: modal first, infinitive at the end."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Add the modal verb müssen: Ich lerne für den Test.",
+     "answers": [
+      "Ich muss für den Test lernen."
+     ],
+     "english": "I have to study for the test.",
+     "explanation": "muss second, lernen at the end."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Add the modal verb können: Sie spricht Spanisch.",
+     "answers": [
+      "Sie kann Spanisch sprechen."
+     ],
+     "english": "She can speak Spanish.",
+     "explanation": "kann second, sprechen at the end."
+    }
+   ]
+  },
+  {
+   "topic": "The pronoun man (man)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Wie ___ man das auf Deutsch?",
+     "options": [
+      "sagen",
+      "sagt",
+      "sagst"
+     ],
+     "answers": [
+      "sagt"
+     ],
+     "english": "How do you say that in German?",
+     "explanation": "man + er-form."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Im Museum ___ man nicht fotografieren.",
+     "options": [
+      "dürfen",
+      "darfst",
+      "darf"
+     ],
+     "answers": [
+      "darf"
+     ],
+     "english": "You can't take photos in the museum.",
+     "explanation": "man darf."
+    },
+    {
+     "kind": "choice",
+     "prompt": "In Deutschland ___ man rechts.",
+     "options": [
+      "fahrt",
+      "fahren",
+      "fährt"
+     ],
+     "answers": [
+      "fährt"
+     ],
+     "english": "In Germany people drive on the right.",
+     "explanation": "man fährt (a → ä)."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Hier ___ man gut essen. (können)",
+     "answers": [
+      "kann"
+     ],
+     "english": "You can eat well here.",
+     "explanation": "man kann."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wo ___ man Fahrkarten? (kaufen)",
+     "answers": [
+      "kauft"
+     ],
+     "english": "Where do you buy tickets?",
+     "explanation": "man kauft."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Im Krankenhaus ___ man leise sein. (müssen)",
+     "answers": [
+      "muss"
+     ],
+     "english": "You have to be quiet in the hospital.",
+     "explanation": "man muss."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a general rule with man: Wir dürfen hier nicht parken.",
+     "answers": [
+      "Man darf hier nicht parken.",
+      "Hier darf man nicht parken."
+     ],
+     "english": "You can't park here.",
+     "explanation": "wir dürfen → man darf."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a general rule with man: Die Leute sprechen hier Englisch.",
+     "answers": [
+      "Man spricht hier Englisch.",
+      "Hier spricht man Englisch."
+     ],
+     "english": "English is spoken here.",
+     "explanation": "man + er-form: spricht."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Hier darf man nicht rauchen.",
+      "Man darf hier nicht rauchen."
+     ],
+     "english": "Smoking is not allowed here.",
+     "explanation": "man after the verb when hier comes first."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wie schreibt man das?"
+     ],
+     "english": "How do you spell that?",
+     "explanation": "W-question with man."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is right?",
+     "options": [
+      "Man müssen pünktlich sein.",
+      "Man musst pünktlich sein.",
+      "Man muss pünktlich sein."
+     ],
+     "answers": [
+      "Man muss pünktlich sein."
+     ],
+     "english": "You have to be on time.",
+     "explanation": "man + er-form."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the sign and the rule",
+     "pairs": [
+      {
+       "left": "🚭",
+       "right": "Hier darf man nicht rauchen."
+      },
+      {
+       "left": "🅿️",
+       "right": "Hier kann man parken."
+      },
+      {
+       "left": "🤫",
+       "right": "Hier muss man leise sein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Imperative (Imperativ)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "(du) ___ bitte das Fenster auf!",
+     "options": [
+      "Mach",
+      "Machen",
+      "Machst"
+     ],
+     "answers": [
+      "Mach"
+     ],
+     "english": "Open the window, please!",
+     "explanation": "du machst → Mach!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "(Sie) ___ bitte Platz!",
+     "options": [
+      "Nimm",
+      "Nehmt",
+      "Nehmen Sie"
+     ],
+     "answers": [
+      "Nehmen Sie"
+     ],
+     "english": "Please take a seat!",
+     "explanation": "Sie-form: verb + Sie."
+    },
+    {
+     "kind": "choice",
+     "prompt": "(ihr) ___ leise, Kinder!",
+     "options": [
+      "Seid",
+      "Sei",
+      "Sind"
+     ],
+     "answers": [
+      "Seid"
+     ],
+     "english": "Be quiet, children!",
+     "explanation": "sein: ihr seid → Seid!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "(du) ___ den Text!",
+     "options": [
+      "Liest",
+      "Lese",
+      "Lies"
+     ],
+     "answers": [
+      "Lies"
+     ],
+     "english": "Read the text!",
+     "explanation": "du liest → Lies!"
+    },
+    {
+     "kind": "choice",
+     "prompt": "(du) ___ langsam!",
+     "options": [
+      "Fährst",
+      "Fahr",
+      "Fähr"
+     ],
+     "answers": [
+      "Fahr"
+     ],
+     "english": "Drive slowly!",
+     "explanation": "a → ä disappears: Fahr!"
+    },
+    {
+     "kind": "gap",
+     "prompt": "(du) ___ mich morgen an! (anrufen)",
+     "answers": [
+      "Ruf"
+     ],
+     "english": "Call me tomorrow!",
+     "explanation": "anrufen → Ruf … an!"
+    },
+    {
+     "kind": "gap",
+     "prompt": "(ihr) ___ eure Bücher! (öffnen)",
+     "answers": [
+      "Öffnet"
+     ],
+     "english": "Open your books!",
+     "explanation": "ihr öffnet → Öffnet!"
+    },
+    {
+     "kind": "gap",
+     "prompt": "(Sie) ___ Sie bitte hier! (warten)",
+     "answers": [
+      "Warten"
+     ],
+     "english": "Please wait here!",
+     "explanation": "Warten Sie!"
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a du-command: Du nimmst eine Tablette.",
+     "answers": [
+      "Nimm eine Tablette!"
+     ],
+     "english": "Take a tablet!",
+     "explanation": "Drop du and -st: nimm."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a Sie-command: Sie trinken viel Wasser.",
+     "answers": [
+      "Trinken Sie viel Wasser!"
+     ],
+     "english": "Drink a lot of water!",
+     "explanation": "Verb first, then Sie."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a du-command: Du stehst früh auf.",
+     "answers": [
+      "Steh früh auf!"
+     ],
+     "english": "Get up early!",
+     "explanation": "Prefix at the end: Steh … auf!"
+    },
+    {
+     "kind": "match",
+     "prompt": "Match du and Sie",
+     "pairs": [
+      {
+       "left": "Komm!",
+       "right": "Kommen Sie!"
+      },
+      {
+       "left": "Sei pünktlich!",
+       "right": "Seien Sie pünktlich!"
+      },
+      {
+       "left": "Gib mir das!",
+       "right": "Geben Sie mir das!"
+      },
+      {
+       "left": "Hilf mir!",
+       "right": "Helfen Sie mir!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
