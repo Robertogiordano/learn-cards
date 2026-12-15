@@ -2,70 +2,44 @@ import LearnCore
 import SwiftUI
 import UIKit
 
-/// The floating assistant button. It lives in a window of its own above the app, so it stays
-/// visible over sheets and full-screen exercises, and touches outside it reach the app below.
+/// The floating assistant button. It lives in a small window of its own, exactly as big as the
+/// button, above the app: it stays visible over sheets and full-screen exercises, and since the
+/// window covers nothing but the button, every other touch reaches the app as usual.
 @MainActor
-final class AssistantOverlay {
+final class AssistantOverlay: NSObject {
     static let shared = AssistantOverlay()
 
+    /// The window: the button plus room for its glow.
+    private static let side: CGFloat = 72
+    private static let margin: CGFloat = 6
+    private static let sideKey = "assistantButtonOnLeft"
+    private static let heightKey = "assistantButtonHeight"
+
     private var window: UIWindow?
+    private weak var scene: UIWindowScene?
+    private var keyboardTop: CGFloat?
+    private var isChatOpen = false
 
     /// Called once the app's scene is on screen.
     func install() {
         guard window == nil else { return }
         let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
         guard let scene = scenes.first(where: { $0.activationState == .foregroundActive }) ?? scenes.first else { return }
-        let window = PassThroughWindow(windowScene: scene)
+        self.scene = scene
+
+        let host = UIHostingController(rootView: AssistantButton { [weak self] in self?.openChat() })
+        host.view.backgroundColor = .clear
+        host.safeAreaRegions = []
+        host.view.addGestureRecognizer(UIPanGestureRecognizer(target: self, action: #selector(drag(_:))))
+
+        let window = UIWindow(windowScene: scene)
         // Above the app and its sheets, below system alerts.
         window.windowLevel = UIWindow.Level(rawValue: UIWindow.Level.normal.rawValue + 1)
         window.backgroundColor = .clear
-        window.rootViewController = AssistantOverlayController()
-        window.isHidden = false
+        window.rootViewController = host
+        window.frame = CGRect(x: 0, y: 0, width: Self.side, height: Self.side)
         self.window = window
-    }
-}
-
-/// Lets touches through wherever nothing of the overlay is hit.
-private final class PassThroughWindow: UIWindow {
-    override func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
-        guard let hit = super.hitTest(point, with: event) else { return nil }
-        return hit === rootViewController?.view ? nil : hit
-    }
-}
-
-private final class PassThroughView: UIView {
-    override func hitTest(_ point: CGPoint, with event: UIEvent?) -> UIView? {
-        let hit = super.hitTest(point, with: event)
-        return hit === self ? nil : hit
-    }
-}
-
-/// Holds the button, lets it be dragged and snaps it to the nearest side; opens the chat.
-private final class AssistantOverlayController: UIViewController {
-    private static let size: CGFloat = 58
-    private static let margin: CGFloat = 12
-    private static let sideKey = "assistantButtonOnLeft"
-    private static let heightKey = "assistantButtonHeight"
-
-    private var button: UIHostingController<AssistantButton>!
-    private var keyboardTop: CGFloat?
-    private var hasPlaced = false
-
-    override func loadView() {
-        view = PassThroughView()
-        view.backgroundColor = .clear
-    }
-
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        button = UIHostingController(rootView: AssistantButton { [weak self] in self?.openChat() })
-        button.view.backgroundColor = .clear
-        button.safeAreaRegions = []
-        button.view.frame = CGRect(x: 0, y: 0, width: Self.size, height: Self.size)
-        addChild(button)
-        view.addSubview(button.view)
-        button.didMove(toParent: self)
-        button.view.addGestureRecognizer(UIPanGestureRecognizer(target: self, action: #selector(drag(_:))))
+        place(animated: false)
 
         let center = NotificationCenter.default
         center.addObserver(self, selector: #selector(keyboardChanged(_:)),
@@ -74,25 +48,21 @@ private final class AssistantOverlayController: UIViewController {
                            name: UIResponder.keyboardWillHideNotification, object: nil)
         center.addObserver(self, selector: #selector(defaultsChanged),
                            name: UserDefaults.didChangeNotification, object: nil)
-        settingsChanged()
+        updateVisibility()
     }
-
-    override func viewDidLayoutSubviews() {
-        super.viewDidLayoutSubviews()
-        if !hasPlaced, view.bounds.height > 0 {
-            hasPlaced = true
-            place(animated: false)
-        }
-    }
-
-    override func viewSafeAreaInsetsDidChange() {
-        super.viewSafeAreaInsetsDidChange()
-        if hasPlaced { place(animated: false) }
-    }
-
-    override var preferredStatusBarStyle: UIStatusBarStyle { .default }
 
     // MARK: - Position
+
+    /// The app's own window, for the screen size, safe area and presenting the chat.
+    private var appWindow: UIWindow? {
+        guard let scene else { return nil }
+        let others = scene.windows.filter { $0 !== window && !$0.isHidden && $0.windowLevel == .normal }
+        return others.first(where: \.isKeyWindow) ?? others.first
+    }
+
+    private var bounds: CGRect { appWindow?.bounds ?? scene?.screen.bounds ?? .zero }
+
+    private var insets: UIEdgeInsets { appWindow?.safeAreaInsets ?? .zero }
 
     private var isOnLeft: Bool {
         get { UserDefaults.standard.bool(forKey: Self.sideKey) }
@@ -108,46 +78,43 @@ private final class AssistantOverlayController: UIViewController {
         set { UserDefaults.standard.set(Double(newValue), forKey: Self.heightKey) }
     }
 
-    private var allowedY: ClosedRange<CGFloat> {
-        let insets = view.safeAreaInsets
-        let top = insets.top + Self.margin + Self.size / 2
-        var bottom = view.bounds.height - insets.bottom - 56 - Self.size / 2
-        if let keyboardTop { bottom = min(bottom, keyboardTop - Self.margin - Self.size / 2) }
-        return top...max(top, bottom)
-    }
-
     private func place(animated: Bool) {
-        let insets = view.safeAreaInsets
-        let x = isOnLeft
-            ? insets.left + Self.margin + Self.size / 2
-            : view.bounds.width - insets.right - Self.margin - Self.size / 2
-        let range = allowedY
-        let y = min(max(view.bounds.height * heightShare, range.lowerBound), range.upperBound)
-        let move = { self.button.view.center = CGPoint(x: x, y: y) }
+        guard let window else { return }
+        let bounds = self.bounds
+        guard bounds.height > 0 else { return }
+        let insets = self.insets
+        let half = Self.side / 2
+        let x = isOnLeft ? insets.left + Self.margin + half : bounds.width - insets.right - Self.margin - half
+        let top = insets.top + Self.margin + half
+        var bottom = bounds.height - insets.bottom - 50 - half
+        if let keyboardTop { bottom = min(bottom, keyboardTop - Self.margin - half) }
+        let y = min(max(bounds.height * heightShare, top), max(top, bottom))
+        let frame = CGRect(x: x - half, y: y - half, width: Self.side, height: Self.side)
         if animated {
             UIView.animate(withDuration: 0.45, delay: 0, usingSpringWithDamping: 0.7, initialSpringVelocity: 0.4,
-                           options: [.allowUserInteraction], animations: move)
+                           options: [.allowUserInteraction]) { window.frame = frame }
         } else {
-            move()
+            window.frame = frame
         }
     }
 
     @objc private func drag(_ gesture: UIPanGestureRecognizer) {
-        guard let moving = gesture.view else { return }
+        guard let window, let button = gesture.view else { return }
         switch gesture.state {
         case .began:
-            UIView.animate(withDuration: 0.15) { moving.transform = CGAffineTransform(scaleX: 1.12, y: 1.12) }
+            UIView.animate(withDuration: 0.15) { button.transform = CGAffineTransform(scaleX: 1.1, y: 1.1) }
         case .changed:
-            let translation = gesture.translation(in: view)
-            moving.center = CGPoint(x: moving.center.x + translation.x, y: moving.center.y + translation.y)
-            gesture.setTranslation(.zero, in: view)
+            // Measured in the app's window, which stays still while this one follows the finger.
+            let translation = gesture.translation(in: appWindow)
+            window.center = CGPoint(x: window.center.x + translation.x, y: window.center.y + translation.y)
+            gesture.setTranslation(.zero, in: appWindow)
         case .ended, .cancelled, .failed:
             // A flick carries the button to the side it was thrown towards.
-            let velocity = gesture.velocity(in: view)
-            let projectedX = moving.center.x + velocity.x * 0.15
-            isOnLeft = projectedX < view.bounds.width / 2
-            heightShare = min(max((moving.center.y + velocity.y * 0.1) / max(view.bounds.height, 1), 0), 1)
-            UIView.animate(withDuration: 0.15) { moving.transform = .identity }
+            let velocity = gesture.velocity(in: appWindow)
+            let bounds = self.bounds
+            isOnLeft = window.center.x + velocity.x * 0.15 < bounds.width / 2
+            heightShare = min(max((window.center.y + velocity.y * 0.1) / max(bounds.height, 1), 0), 1)
+            UIView.animate(withDuration: 0.15) { button.transform = .identity }
             place(animated: true)
         default:
             break
@@ -156,8 +123,7 @@ private final class AssistantOverlayController: UIViewController {
 
     @objc private func keyboardChanged(_ note: Notification) {
         guard let frame = note.userInfo?[UIResponder.keyboardFrameEndUserInfoKey] as? CGRect else { return }
-        let local = view.convert(frame, from: nil)
-        keyboardTop = local.minY < view.bounds.height ? local.minY : nil
+        keyboardTop = frame.minY < bounds.height ? frame.minY : nil
         place(animated: true)
     }
 
@@ -167,20 +133,30 @@ private final class AssistantOverlayController: UIViewController {
     }
 
     @objc private func defaultsChanged() {
-        DispatchQueue.main.async { [weak self] in self?.settingsChanged() }
+        DispatchQueue.main.async { [weak self] in self?.updateVisibility() }
     }
 
-    private func settingsChanged() {
-        let visible = UserDefaults.standard.object(forKey: SettingsKey.showAssistantButton) as? Bool ?? true
-        if button.view.isHidden == visible { button.view.isHidden = !visible }
+    private func updateVisibility() {
+        let enabled = UserDefaults.standard.object(forKey: SettingsKey.showAssistantButton) as? Bool ?? true
+        let hidden = !enabled || isChatOpen
+        if window?.isHidden != hidden { window?.isHidden = hidden }
+        if !hidden { place(animated: false) }
     }
 
     // MARK: - Chat
 
+    /// The chat is a sheet of the app itself, over whatever is on screen; the button hides meanwhile.
     private func openChat() {
-        guard presentedViewController == nil else { return }
+        guard !isChatOpen, var top = appWindow?.rootViewController else { return }
+        while let presented = top.presentedViewController, !presented.isBeingDismissed {
+            top = presented
+        }
         let screen = AssistantContextStore.shared.current
-        let chat = UIHostingController(rootView: AssistantChatSheet(screen: screen))
+        let chat = AssistantChatController(rootView: AssistantChatSheet(screen: screen))
+        chat.onClose = { [weak self] in
+            self?.isChatOpen = false
+            self?.updateVisibility()
+        }
         chat.modalPresentationStyle = .pageSheet
         if let sheet = chat.sheetPresentationController {
             sheet.detents = [.medium(), .large()]
@@ -188,7 +164,22 @@ private final class AssistantOverlayController: UIViewController {
             sheet.prefersScrollingExpandsWhenScrolledToEdge = true
         }
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
-        present(chat, animated: true)
+        isChatOpen = true
+        updateVisibility()
+        top.present(chat, animated: true)
+    }
+}
+
+/// The chat sheet; tells the overlay when it is gone, however it was closed.
+private final class AssistantChatController: UIHostingController<AssistantChatSheet> {
+    var onClose: (() -> Void)?
+
+    override func viewDidDisappear(_ animated: Bool) {
+        super.viewDidDisappear(animated)
+        if isBeingDismissed || presentingViewController == nil {
+            onClose?()
+            onClose = nil
+        }
     }
 }
 
@@ -213,7 +204,9 @@ private struct AssistantButton: View {
                     .foregroundStyle(.white)
                     .symbolEffect(.bounce, value: store.current.title)
             }
-            .padding(2)
+            .frame(width: 58, height: 58)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityLabel("Ask the assistant about \(store.current.title)")
