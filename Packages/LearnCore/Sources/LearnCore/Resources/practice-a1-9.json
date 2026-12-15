@@ -1,0 +1,661 @@
+{
+ "topics": [
+  {
+   "topic": "Prepositions with accusative (Präpositionen mit Akkusativ)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Wir gehen durch ___ Park.",
+     "options": [
+      "dem",
+      "der",
+      "den"
+     ],
+     "answers": [
+      "den"
+     ],
+     "english": "We walk through the park.",
+     "explanation": "durch + accusative: den."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Geschenk ist für ___. (you)",
+     "options": [
+      "dich",
+      "dir",
+      "du"
+     ],
+     "answers": [
+      "dich"
+     ],
+     "english": "The present is for you.",
+     "explanation": "für + accusative: dich."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er fährt gegen ___ Baum.",
+     "options": [
+      "einem",
+      "einen",
+      "ein"
+     ],
+     "answers": [
+      "einen"
+     ],
+     "english": "He drives into a tree.",
+     "explanation": "gegen + accusative: einen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke Tee ohne ___ Zucker.",
+     "options": [
+      "dem",
+      "den",
+      "(no article)"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "I drink tea without sugar.",
+     "explanation": "Uncountable, in general: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir laufen um ___ See.",
+     "options": [
+      "dem",
+      "die",
+      "den"
+     ],
+     "answers": [
+      "den"
+     ],
+     "english": "We run around the lake.",
+     "explanation": "um + accusative, der See → den."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich kaufe Blumen für ___ Mutter. (mein)",
+     "answers": [
+      "meine"
+     ],
+     "english": "I buy flowers for my mother.",
+     "explanation": "für + accusative, feminine: meine."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ohne ___ Mann fahre ich nicht. (mein)",
+     "answers": [
+      "meinen"
+     ],
+     "english": "I won't go without my husband.",
+     "explanation": "ohne + accusative, masculine: meinen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Apotheke ist um ___ Ecke. (die)",
+     "answers": [
+      "die"
+     ],
+     "english": "The pharmacy is around the corner.",
+     "explanation": "um die Ecke."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir kommen gegen 8 ___. (o'clock)",
+     "answers": [
+      "Uhr"
+     ],
+     "english": "We'll come around 8.",
+     "explanation": "gegen + time = around."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace with a pronoun: Das ist für meinen Vater.",
+     "answers": [
+      "Das ist für ihn."
+     ],
+     "english": "That's for him.",
+     "explanation": "für + accusative: ihn."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the preposition and the meaning",
+     "pairs": [
+      {
+       "left": "durch",
+       "right": "through"
+      },
+      {
+       "left": "für",
+       "right": "for"
+      },
+      {
+       "left": "gegen",
+       "right": "against"
+      },
+      {
+       "left": "ohne",
+       "right": "without"
+      },
+      {
+       "left": "um",
+       "right": "around"
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wir gehen durch die Stadt."
+     ],
+     "english": "We walk through the town.",
+     "explanation": "durch + accusative."
+    }
+   ]
+  },
+  {
+   "topic": "Prepositions with dative (Präpositionen mit Dativ)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich wohne seit ___ Jahr in Leipzig.",
+     "options": [
+      "ein",
+      "einem",
+      "einen"
+     ],
+     "answers": [
+      "einem"
+     ],
+     "english": "I've lived in Leipzig for a year.",
+     "explanation": "seit + dative: einem Jahr."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wie komme ich ___ Bahnhof?",
+     "options": [
+      "zur",
+      "zum",
+      "zu die"
+     ],
+     "answers": [
+      "zum"
+     ],
+     "english": "How do I get to the station?",
+     "explanation": "der Bahnhof: zu + dem = zum."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie geht ___ Schule.",
+     "options": [
+      "zu",
+      "zur",
+      "zum"
+     ],
+     "answers": [
+      "zur"
+     ],
+     "english": "She goes to school.",
+     "explanation": "die Schule: zu + der = zur."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Nach ___ Kurs gehen wir essen.",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "answers": [
+      "dem"
+     ],
+     "english": "After the course we go out to eat.",
+     "explanation": "nach + dative, der Kurs → dem."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich komme gerade ___ Supermarkt.",
+     "options": [
+      "von",
+      "vom",
+      "zum"
+     ],
+     "answers": [
+      "vom"
+     ],
+     "english": "I'm just coming from the supermarket.",
+     "explanation": "von + dem = vom."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Er wohnt bei ___ Eltern. (sein)",
+     "answers": [
+      "seinen"
+     ],
+     "english": "He lives with his parents.",
+     "explanation": "Plural dative: seinen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich fahre mit ___ Freundin in den Urlaub. (mein)",
+     "answers": [
+      "meiner"
+     ],
+     "english": "I'm going on holiday with my girlfriend.",
+     "explanation": "Feminine dative: meiner."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Bank ist gegenüber ___ Post. (die)",
+     "answers": [
+      "der"
+     ],
+     "english": "The bank is opposite the post office.",
+     "explanation": "die Post → der Post."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich lerne seit drei ___ Deutsch. (Monate)",
+     "answers": [
+      "Monaten"
+     ],
+     "english": "I've been learning German for three months.",
+     "explanation": "Plural dative: -n."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Shorten it: Ich gehe zu dem Arzt.",
+     "answers": [
+      "Ich gehe zum Arzt."
+     ],
+     "english": "I'm going to the doctor.",
+     "explanation": "zu dem → zum."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the long and the short form",
+     "pairs": [
+      {
+       "left": "zu dem",
+       "right": "zum"
+      },
+      {
+       "left": "zu der",
+       "right": "zur"
+      },
+      {
+       "left": "bei dem",
+       "right": "beim"
+      },
+      {
+       "left": "von dem",
+       "right": "vom"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "prompt": "Accusative or dative preposition?",
+     "pairs": [
+      {
+       "left": "für",
+       "right": "accusative"
+      },
+      {
+       "left": "mit",
+       "right": "dative"
+      },
+      {
+       "left": "ohne",
+       "right": "accusative"
+      },
+      {
+       "left": "seit",
+       "right": "dative"
+      },
+      {
+       "left": "durch",
+       "right": "accusative"
+      },
+      {
+       "left": "bei",
+       "right": "dative"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Two-way prepositions (Wechselpräpositionen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich gehe in ___ Küche.",
+     "options": [
+      "der",
+      "die",
+      "dem"
+     ],
+     "answers": [
+      "die"
+     ],
+     "english": "I go into the kitchen.",
+     "explanation": "Wohin? → accusative: die Küche."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich bin in ___ Küche.",
+     "options": [
+      "der",
+      "den",
+      "die"
+     ],
+     "answers": [
+      "der"
+     ],
+     "english": "I'm in the kitchen.",
+     "explanation": "Wo? → dative: der Küche."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Bild hängt an ___ Wand.",
+     "options": [
+      "dem",
+      "der",
+      "die"
+     ],
+     "answers": [
+      "der"
+     ],
+     "english": "The picture hangs on the wall.",
+     "explanation": "Wo? → dative."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich lege das Handy auf ___ Tisch.",
+     "options": [
+      "den",
+      "dem",
+      "der"
+     ],
+     "answers": [
+      "den"
+     ],
+     "english": "I put the phone on the table.",
+     "explanation": "Wohin? → accusative: den Tisch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Katze schläft unter ___ Bett.",
+     "options": [
+      "den",
+      "das",
+      "dem"
+     ],
+     "answers": [
+      "dem"
+     ],
+     "english": "The cat sleeps under the bed.",
+     "explanation": "Wo? → dative: dem Bett."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir gehen heute ___ Kino. (in + das)",
+     "answers": [
+      "ins"
+     ],
+     "english": "We're going to the cinema today.",
+     "explanation": "Wohin? in das = ins."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir sind heute ___ Kino. (in + dem)",
+     "answers": [
+      "im"
+     ],
+     "english": "We're at the cinema today.",
+     "explanation": "Wo? in dem = im."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das Auto steht vor ___ Haus. (das)",
+     "answers": [
+      "dem"
+     ],
+     "english": "The car is in front of the house.",
+     "explanation": "Wo? → dative: dem Haus."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Stell die Lampe neben ___ Sofa! (das)",
+     "answers": [
+      "das"
+     ],
+     "english": "Put the lamp next to the sofa!",
+     "explanation": "Wohin? → accusative: das Sofa."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Wohin (accusative) or wo (dative)?",
+     "pairs": [
+      {
+       "left": "in den Garten gehen",
+       "right": "wohin"
+      },
+      {
+       "left": "im Garten sitzen",
+       "right": "wo"
+      },
+      {
+       "left": "an die Tafel schreiben",
+       "right": "wohin"
+      },
+      {
+       "left": "an der Tafel stehen",
+       "right": "wo"
+      },
+      {
+       "left": "auf das Bett legen",
+       "right": "wohin"
+      },
+      {
+       "left": "auf dem Bett liegen",
+       "right": "wo"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer: Wo ist der Schlüssel? (auf, der Tisch)",
+     "answers": [
+      "Der Schlüssel ist auf dem Tisch.",
+      "Er ist auf dem Tisch.",
+      "Auf dem Tisch."
+     ],
+     "english": "The key is on the table.",
+     "explanation": "Wo? → dative."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer: Wohin gehst du? (in, die Stadt)",
+     "answers": [
+      "Ich gehe in die Stadt.",
+      "In die Stadt."
+     ],
+     "english": "I'm going into town.",
+     "explanation": "Wohin? → accusative."
+    }
+   ]
+  },
+  {
+   "topic": "Verbs for positions and directions (Verben für Positionen und Richtungen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Die Flasche ___ auf dem Tisch.",
+     "options": [
+      "liegt auf den",
+      "steht",
+      "stellt"
+     ],
+     "answers": [
+      "steht"
+     ],
+     "english": "The bottle is (standing) on the table.",
+     "explanation": "Position, upright: stehen + dative."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ die Flasche in den Kühlschrank.",
+     "options": [
+      "stelle",
+      "stehe",
+      "sitze"
+     ],
+     "answers": [
+      "stelle"
+     ],
+     "english": "I put the bottle in the fridge.",
+     "explanation": "Movement, upright: stellen + accusative."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Buch ___ auf dem Sofa.",
+     "options": [
+      "liegt",
+      "stellt",
+      "legt"
+     ],
+     "answers": [
+      "liegt"
+     ],
+     "english": "The book is lying on the sofa.",
+     "explanation": "Position, flat: liegen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ die Zeitung auf den Tisch.",
+     "options": [
+      "liegt",
+      "sitzt",
+      "legt"
+     ],
+     "answers": [
+      "legt"
+     ],
+     "english": "He puts the newspaper on the table.",
+     "explanation": "Movement, flat: legen."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Kinder ___ auf dem Boden.",
+     "options": [
+      "stellen",
+      "sitzen",
+      "setzen"
+     ],
+     "answers": [
+      "sitzen"
+     ],
+     "english": "The children are sitting on the floor.",
+     "explanation": "Position: sitzen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich ___ das Bild an die Wand. (hängen, movement)",
+     "answers": [
+      "hänge"
+     ],
+     "english": "I hang the picture on the wall.",
+     "explanation": "hängen + accusative for movement."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Die Jacke hängt an ___ Tür. (die)",
+     "answers": [
+      "der"
+     ],
+     "english": "The jacket hangs on the door.",
+     "explanation": "Position → dative: der Tür."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Leg den Schlüssel auf ___ Regal! (das)",
+     "answers": [
+      "das"
+     ],
+     "english": "Put the key on the shelf!",
+     "explanation": "Movement → accusative: das Regal."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Teller steht auf ___ Tisch. (der)",
+     "answers": [
+      "dem"
+     ],
+     "english": "The plate is on the table.",
+     "explanation": "Position → dative: dem Tisch."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Movement or position?",
+     "pairs": [
+      {
+       "left": "stellen",
+       "right": "movement"
+      },
+      {
+       "left": "stehen",
+       "right": "position"
+      },
+      {
+       "left": "legen",
+       "right": "movement"
+      },
+      {
+       "left": "liegen",
+       "right": "position"
+      },
+      {
+       "left": "setzen",
+       "right": "movement"
+      },
+      {
+       "left": "sitzen",
+       "right": "position"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "prompt": "Match movement and position",
+     "pairs": [
+      {
+       "left": "stellen",
+       "right": "stehen"
+      },
+      {
+       "left": "legen",
+       "right": "liegen"
+      },
+      {
+       "left": "setzen",
+       "right": "sitzen"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say where it is now: Ich lege das Handy auf den Tisch. → Das Handy …",
+     "answers": [
+      "Das Handy liegt auf dem Tisch."
+     ],
+     "english": "The phone is on the table.",
+     "explanation": "legen → liegen, accusative → dative."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,697 @@
+{
+ "topics": [
+  {
+   "topic": "Articles (Artikel)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "___ Tisch ist groß.",
+     "options": [
+      "Die",
+      "Das",
+      "Der"
+     ],
+     "answers": [
+      "Der"
+     ],
+     "english": "The table is big.",
+     "explanation": "der Tisch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Lampe ist neu.",
+     "options": [
+      "Die",
+      "Der",
+      "Das"
+     ],
+     "answers": [
+      "Die"
+     ],
+     "english": "The lamp is new.",
+     "explanation": "die Lampe."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Buch ist interessant.",
+     "options": [
+      "Das",
+      "Die",
+      "Der"
+     ],
+     "answers": [
+      "Das"
+     ],
+     "english": "The book is interesting.",
+     "explanation": "das Buch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das ist ___ Stuhl.",
+     "options": [
+      "eine",
+      "einen",
+      "ein"
+     ],
+     "answers": [
+      "ein"
+     ],
+     "english": "That is a chair.",
+     "explanation": "der Stuhl → ein Stuhl."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das ist ___ Tasche.",
+     "options": [
+      "einer",
+      "eine",
+      "ein"
+     ],
+     "answers": [
+      "eine"
+     ],
+     "english": "That is a bag.",
+     "explanation": "die Tasche → eine Tasche."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Wohnung ist schön.",
+     "options": [
+      "Das",
+      "Der",
+      "Die"
+     ],
+     "answers": [
+      "Die"
+     ],
+     "english": "The flat is nice.",
+     "explanation": "-ung is always die."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Mädchen heißt Lena.",
+     "options": [
+      "Der",
+      "Die",
+      "Das"
+     ],
+     "answers": [
+      "Das"
+     ],
+     "english": "The girl is called Lena.",
+     "explanation": "-chen is always das."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ Handy. Das Handy ist neu.",
+     "answers": [
+      "ein"
+     ],
+     "english": "That is a mobile phone.",
+     "explanation": "das Handy → ein Handy."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Hier ist ___ Kuli. Der Kuli ist blau.",
+     "answers": [
+      "ein"
+     ],
+     "english": "Here is a pen.",
+     "explanation": "der Kuli → ein Kuli."
+    },
+    {
+     "kind": "sort",
+     "prompt": "der, die or das?",
+     "pairs": [
+      {
+       "left": "Zeitung",
+       "right": "die"
+      },
+      {
+       "left": "Computer",
+       "right": "der"
+      },
+      {
+       "left": "Brötchen",
+       "right": "das"
+      },
+      {
+       "left": "Freiheit",
+       "right": "die"
+      },
+      {
+       "left": "Montag",
+       "right": "der"
+      },
+      {
+       "left": "Museum",
+       "right": "das"
+      }
+     ],
+     "explanation": "-ung/-heit: die; -er and days: der; -chen/-um: das."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the definite and indefinite article",
+     "pairs": [
+      {
+       "left": "der Schrank",
+       "right": "ein Schrank"
+      },
+      {
+       "left": "die Uhr",
+       "right": "eine Uhr"
+      },
+      {
+       "left": "das Bett",
+       "right": "ein Bett"
+      },
+      {
+       "left": "die Bücher",
+       "right": "Bücher"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace the indefinite article with the definite one: Das ist eine Brille.",
+     "answers": [
+      "Das ist die Brille."
+     ],
+     "english": "That is the glasses.",
+     "explanation": "eine → die."
+    }
+   ]
+  },
+  {
+   "topic": "Plural (Plural)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "der Tisch → die ___",
+     "options": [
+      "Tische",
+      "Tischer",
+      "Tischen"
+     ],
+     "answers": [
+      "Tische"
+     ],
+     "english": "the tables",
+     "explanation": "-e plural."
+    },
+    {
+     "kind": "choice",
+     "prompt": "die Lampe → die ___",
+     "options": [
+      "Lampes",
+      "Lampe",
+      "Lampen"
+     ],
+     "answers": [
+      "Lampen"
+     ],
+     "english": "the lamps",
+     "explanation": "Feminine in -e: add -n."
+    },
+    {
+     "kind": "choice",
+     "prompt": "das Buch → die ___",
+     "options": [
+      "Buche",
+      "Bücher",
+      "Buchs"
+     ],
+     "answers": [
+      "Bücher"
+     ],
+     "english": "the books",
+     "explanation": "-er with umlaut."
+    },
+    {
+     "kind": "choice",
+     "prompt": "das Auto → die ___",
+     "options": [
+      "Auter",
+      "Autos",
+      "Autoen"
+     ],
+     "answers": [
+      "Autos"
+     ],
+     "english": "the cars",
+     "explanation": "Ends in a vowel, foreign word: -s."
+    },
+    {
+     "kind": "choice",
+     "prompt": "der Lehrer → die ___",
+     "options": [
+      "Lehrer",
+      "Lehrern",
+      "Lehrers"
+     ],
+     "answers": [
+      "Lehrer"
+     ],
+     "english": "the teachers",
+     "explanation": "Nouns in -er often stay the same."
+    },
+    {
+     "kind": "gap",
+     "prompt": "ein Stuhl, zwei ___",
+     "answers": [
+      "Stühle"
+     ],
+     "english": "one chair, two chairs",
+     "explanation": "Stuhl → Stühle, umlaut and -e."
+    },
+    {
+     "kind": "gap",
+     "prompt": "eine Zeitung, drei ___",
+     "answers": [
+      "Zeitungen"
+     ],
+     "english": "one newspaper, three newspapers",
+     "explanation": "-ung → -ungen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "ein Kind, vier ___",
+     "answers": [
+      "Kinder"
+     ],
+     "english": "one child, four children",
+     "explanation": "Kind → Kinder."
+    },
+    {
+     "kind": "gap",
+     "prompt": "eine Frau, zwei ___",
+     "answers": [
+      "Frauen"
+     ],
+     "english": "one woman, two women",
+     "explanation": "Feminine: -en."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match singular and plural",
+     "pairs": [
+      {
+       "left": "die Mutter",
+       "right": "die Mütter"
+      },
+      {
+       "left": "das Handy",
+       "right": "die Handys"
+      },
+      {
+       "left": "der Apfel",
+       "right": "die Äpfel"
+      },
+      {
+       "left": "die Tür",
+       "right": "die Türen"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make it plural: Der Schrank ist groß.",
+     "answers": [
+      "Die Schränke sind groß."
+     ],
+     "english": "The wardrobes are big.",
+     "explanation": "Schrank → Schränke, and ist → sind."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Which plural ending?",
+     "pairs": [
+      {
+       "left": "die Tasche",
+       "right": "-n"
+      },
+      {
+       "left": "das Foto",
+       "right": "-s"
+      },
+      {
+       "left": "der Hund",
+       "right": "-e"
+      },
+      {
+       "left": "die Blume",
+       "right": "-n"
+      },
+      {
+       "left": "das Kino",
+       "right": "-s"
+      },
+      {
+       "left": "der Tag",
+       "right": "-e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Compound nouns (Komposita)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "die Küche + der Tisch = ___ Küchentisch",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answers": [
+      "der"
+     ],
+     "english": "the kitchen table",
+     "explanation": "The last word decides: der Tisch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "das Haus + die Tür = ___ Haustür",
+     "options": [
+      "das",
+      "die",
+      "der"
+     ],
+     "answers": [
+      "die"
+     ],
+     "english": "the front door",
+     "explanation": "die Tür → die Haustür."
+    },
+    {
+     "kind": "choice",
+     "prompt": "der Kaffee + die Tasse = ___ Kaffeetasse",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answers": [
+      "die"
+     ],
+     "english": "the coffee cup",
+     "explanation": "die Tasse."
+    },
+    {
+     "kind": "choice",
+     "prompt": "die Hand + das Tuch = ___ Handtuch",
+     "options": [
+      "die",
+      "der",
+      "das"
+     ],
+     "answers": [
+      "das"
+     ],
+     "english": "the towel",
+     "explanation": "das Tuch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "What is a Kinderzimmer?",
+     "options": [
+      "a big child",
+      "a room for children",
+      "a child in a room"
+     ],
+     "answers": [
+      "a room for children"
+     ],
+     "english": "children's room",
+     "explanation": "The last part says what it is: a room."
+    },
+    {
+     "kind": "gap",
+     "prompt": "die Arbeit + der Platz = der Arbeit___platz",
+     "answers": [
+      "s"
+     ],
+     "english": "the workplace",
+     "explanation": "Linking -s- after -t (Arbeit-s-platz)."
+    },
+    {
+     "kind": "gap",
+     "prompt": "die Sonne + die Brille = die Sonne___brille",
+     "answers": [
+      "n"
+     ],
+     "english": "sunglasses",
+     "explanation": "Linking -n-."
+    },
+    {
+     "kind": "gap",
+     "prompt": "schreiben + der Tisch = der ___tisch",
+     "answers": [
+      "Schreib"
+     ],
+     "english": "desk",
+     "explanation": "Verb stem + noun: Schreibtisch."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the parts and the compound",
+     "pairs": [
+      {
+       "left": "Bus + Haltestelle",
+       "right": "die Bushaltestelle"
+      },
+      {
+       "left": "Geburt + Tag",
+       "right": "der Geburtstag"
+      },
+      {
+       "left": "Schlaf + Zimmer",
+       "right": "das Schlafzimmer"
+      },
+      {
+       "left": "Apfel + Saft",
+       "right": "der Apfelsaft"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make one word: die Tür vom Auto",
+     "answers": [
+      "die Autotür"
+     ],
+     "english": "the car door",
+     "explanation": "Auto + Tür, article from Tür."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make one word: der Saft aus Orangen",
+     "answers": [
+      "der Orangensaft"
+     ],
+     "english": "orange juice",
+     "explanation": "Orange + n + Saft, article from Saft."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Which article does the compound take?",
+     "pairs": [
+      {
+       "left": "Wohnzimmer",
+       "right": "das"
+      },
+      {
+       "left": "Bahnhof",
+       "right": "der"
+      },
+      {
+       "left": "Telefonnummer",
+       "right": "die"
+      },
+      {
+       "left": "Kühlschrank",
+       "right": "der"
+      },
+      {
+       "left": "Hausaufgabe",
+       "right": "die"
+      },
+      {
+       "left": "Fahrrad",
+       "right": "das"
+      }
+     ],
+     "explanation": "Look at the last part: Zimmer, Hof, Nummer, Schrank, Aufgabe, Rad."
+    }
+   ]
+  },
+  {
+   "topic": "Negation (Negation)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Das ist ___ Stuhl, das ist ein Sessel.",
+     "options": [
+      "nicht",
+      "keine",
+      "kein"
+     ],
+     "answers": [
+      "kein"
+     ],
+     "english": "That's not a chair, it's an armchair.",
+     "explanation": "ein Stuhl → kein Stuhl."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe heute ___ Zeit.",
+     "options": [
+      "keine",
+      "kein",
+      "nicht"
+     ],
+     "answers": [
+      "keine"
+     ],
+     "english": "I have no time today.",
+     "explanation": "die Zeit, no article → keine."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er kommt heute ___.",
+     "options": [
+      "nicht",
+      "keine",
+      "kein"
+     ],
+     "answers": [
+      "nicht"
+     ],
+     "english": "He is not coming today.",
+     "explanation": "Negating a verb: nicht."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Hotel ist ___ teuer.",
+     "options": [
+      "keine",
+      "kein",
+      "nicht"
+     ],
+     "answers": [
+      "nicht"
+     ],
+     "english": "The hotel is not expensive.",
+     "explanation": "Adjective: nicht."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hast du kein Auto? – ___, ich habe ein Auto.",
+     "options": [
+      "Nein",
+      "Doch",
+      "Ja"
+     ],
+     "answers": [
+      "Doch"
+     ],
+     "english": "Don't you have a car? – Yes, I do.",
+     "explanation": "Yes to a negative question: doch."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich trinke ___ Kaffee. (no coffee)",
+     "answers": [
+      "keinen"
+     ],
+     "english": "I don't drink coffee.",
+     "explanation": "der Kaffee, accusative: keinen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir haben ___ Kinder.",
+     "answers": [
+      "keine"
+     ],
+     "english": "We have no children.",
+     "explanation": "Plural: keine."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das ist ___ meine Tasche.",
+     "answers": [
+      "nicht"
+     ],
+     "english": "That's not my bag.",
+     "explanation": "With mein: nicht."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say the opposite: Ich habe einen Hund.",
+     "answers": [
+      "Ich habe keinen Hund."
+     ],
+     "english": "I don't have a dog.",
+     "explanation": "einen → keinen."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Say the opposite: Sie wohnt in Berlin.",
+     "answers": [
+      "Sie wohnt nicht in Berlin."
+     ],
+     "english": "She doesn't live in Berlin.",
+     "explanation": "Verb + place: nicht before the place."
+    },
+    {
+     "kind": "sort",
+     "prompt": "kein or nicht?",
+     "pairs": [
+      {
+       "left": "Ich spiele ___ Fußball.",
+       "right": "nicht"
+      },
+      {
+       "left": "Das ist ___ Problem.",
+       "right": "kein"
+      },
+      {
+       "left": "Er ist ___ müde.",
+       "right": "nicht"
+      },
+      {
+       "left": "Ich habe ___ Bruder.",
+       "right": "keinen"
+      },
+      {
+       "left": "Das ist ___ Lampe.",
+       "right": "keine"
+      }
+     ],
+     "explanation": "Nouns with ein/no article take kein-; verbs, adjectives and sports like Fußball spielen take nicht."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the question and the answer",
+     "pairs": [
+      {
+       "left": "Hast du Hunger?",
+       "right": "Ja, sehr."
+      },
+      {
+       "left": "Hast du keinen Hunger?",
+       "right": "Doch, ein bisschen."
+      },
+      {
+       "left": "Kommst du nicht?",
+       "right": "Nein, ich bin krank."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

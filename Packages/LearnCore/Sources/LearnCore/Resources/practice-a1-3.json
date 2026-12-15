@@ -1,0 +1,847 @@
+{
+ "topics": [
+  {
+   "topic": "Verbs with an accusative object (Verben mit Akkusativobjekt)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich möchte ___ Kaffee.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "answers": [
+      "einen"
+     ],
+     "english": "I'd like a coffee.",
+     "explanation": "der Kaffee → einen Kaffee."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir brauchen ___ Tisch.",
+     "options": [
+      "ein",
+      "einen",
+      "der"
+     ],
+     "answers": [
+      "einen"
+     ],
+     "english": "We need a table.",
+     "explanation": "der Tisch → einen Tisch."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich nehme ___ Suppe.",
+     "options": [
+      "den",
+      "die",
+      "der"
+     ],
+     "answers": [
+      "die"
+     ],
+     "english": "I'll have the soup.",
+     "explanation": "Feminine doesn't change."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er kauft ___ Brot.",
+     "options": [
+      "einen",
+      "ein",
+      "eine"
+     ],
+     "answers": [
+      "ein"
+     ],
+     "english": "He buys a loaf of bread.",
+     "explanation": "Neuter doesn't change."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Hast du ___ Bruder?",
+     "options": [
+      "eine",
+      "ein",
+      "einen"
+     ],
+     "answers": [
+      "einen"
+     ],
+     "english": "Do you have a brother?",
+     "explanation": "haben + accusative: einen Bruder."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Isst du ___ Salat? (der)",
+     "answers": [
+      "den"
+     ],
+     "english": "Are you eating the salad?",
+     "explanation": "der → den."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich trinke ___ Tee. (ein)",
+     "answers": [
+      "einen"
+     ],
+     "english": "I drink a tea.",
+     "explanation": "der Tee → einen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Sie hat ___ Zeit. (no)",
+     "answers": [
+      "keine"
+     ],
+     "english": "She has no time.",
+     "explanation": "die Zeit → keine."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir haben ___ Hund. (no)",
+     "answers": [
+      "keinen"
+     ],
+     "english": "We don't have a dog.",
+     "explanation": "der Hund → keinen."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make it accusative: Der Apfel ist rot. → Ich esse …",
+     "answers": [
+      "Ich esse den Apfel."
+     ],
+     "english": "I eat the apple.",
+     "explanation": "der Apfel → den Apfel."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich möchte einen Orangensaft."
+     ],
+     "english": "I'd like an orange juice.",
+     "explanation": "Verb second, object after."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Does the article change in the accusative?",
+     "pairs": [
+      {
+       "left": "der Wein",
+       "right": "changes"
+      },
+      {
+       "left": "die Milch",
+       "right": "stays"
+      },
+      {
+       "left": "das Wasser",
+       "right": "stays"
+      },
+      {
+       "left": "der Käse",
+       "right": "changes"
+      },
+      {
+       "left": "die Äpfel",
+       "right": "stays"
+      }
+     ],
+     "explanation": "Only masculine nouns change: der → den."
+    }
+   ]
+  },
+  {
+   "topic": "Personal pronouns in the accusative (Personalpronomen im Akkusativ)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Kennst du Paul? – Ja, ich kenne ___.",
+     "options": [
+      "ihn",
+      "ihm",
+      "er"
+     ],
+     "answers": [
+      "ihn"
+     ],
+     "english": "Do you know Paul? – Yes, I know him.",
+     "explanation": "er → ihn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Der Kuchen ist lecker. Ich nehme ___.",
+     "options": [
+      "es",
+      "ihn",
+      "sie"
+     ],
+     "answers": [
+      "ihn"
+     ],
+     "english": "The cake is tasty. I'll take it.",
+     "explanation": "der Kuchen → ihn."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Die Suppe ist kalt. Ich esse ___ nicht.",
+     "options": [
+      "sie",
+      "ihn",
+      "es"
+     ],
+     "answers": [
+      "sie"
+     ],
+     "english": "The soup is cold. I won't eat it.",
+     "explanation": "die Suppe → sie."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Das Brot ist frisch. Ich kaufe ___.",
+     "options": [
+      "ihn",
+      "sie",
+      "es"
+     ],
+     "answers": [
+      "es"
+     ],
+     "english": "The bread is fresh. I'll buy it.",
+     "explanation": "das Brot → es."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich liebe ___, Anna!",
+     "options": [
+      "dir",
+      "du",
+      "dich"
+     ],
+     "answers": [
+      "dich"
+     ],
+     "english": "I love you, Anna!",
+     "explanation": "du → dich."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Besuchst du ___ morgen? (me)",
+     "answers": [
+      "mich"
+     ],
+     "english": "Will you visit me tomorrow?",
+     "explanation": "ich → mich."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir sehen ___ heute Abend, Lisa und Tom! (you all)",
+     "answers": [
+      "euch"
+     ],
+     "english": "We'll see you tonight, Lisa and Tom!",
+     "explanation": "ihr → euch."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Lehrer fragt ___. (us)",
+     "answers": [
+      "uns"
+     ],
+     "english": "The teacher asks us.",
+     "explanation": "wir → uns."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Frau Kern, ich verstehe ___ nicht. (you, polite)",
+     "answers": [
+      "Sie"
+     ],
+     "english": "Mrs Kern, I don't understand you.",
+     "explanation": "Sie stays Sie."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace the noun with a pronoun: Ich mag den Film.",
+     "answers": [
+      "Ich mag ihn."
+     ],
+     "english": "I like it.",
+     "explanation": "der Film → ihn."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Replace the noun with a pronoun: Er trinkt die Milch.",
+     "answers": [
+      "Er trinkt sie."
+     ],
+     "english": "He drinks it.",
+     "explanation": "die Milch → sie."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match nominative and accusative",
+     "pairs": [
+      {
+       "left": "ich",
+       "right": "mich"
+      },
+      {
+       "left": "du",
+       "right": "dich"
+      },
+      {
+       "left": "er",
+       "right": "ihn"
+      },
+      {
+       "left": "wir",
+       "right": "uns"
+      },
+      {
+       "left": "ihr",
+       "right": "euch"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Using articles (Artikel-Gebrauch)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich habe ___ Katze. Die Katze heißt Mimi.",
+     "options": [
+      "eine",
+      "(no article)",
+      "die"
+     ],
+     "answers": [
+      "eine"
+     ],
+     "english": "I have a cat. The cat is called Mimi.",
+     "explanation": "First mention: eine."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe eine Katze. ___ Katze heißt Mimi.",
+     "options": [
+      "Eine",
+      "(no article)",
+      "Die"
+     ],
+     "answers": [
+      "Die"
+     ],
+     "english": "The cat is called Mimi.",
+     "explanation": "Already mentioned: die."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Sonne scheint.",
+     "options": [
+      "Die",
+      "Eine",
+      "(no article)"
+     ],
+     "answers": [
+      "Die"
+     ],
+     "english": "The sun is shining.",
+     "explanation": "Unique things take der/die/das."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ist ___ Lehrer.",
+     "options": [
+      "der",
+      "ein",
+      "(no article)"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "He is a teacher.",
+     "explanation": "Jobs after sein: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich esse gern ___ Äpfel.",
+     "options": [
+      "(no article)",
+      "eine",
+      "die"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "I like eating apples.",
+     "explanation": "Plural in general: no article."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Da ist ___ Supermarkt. Der Supermarkt ist neu.",
+     "answers": [
+      "ein"
+     ],
+     "english": "There is a supermarket.",
+     "explanation": "First mention: ein."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wir kaufen ein Auto. ___ Auto ist rot.",
+     "answers": [
+      "Das"
+     ],
+     "english": "We buy a car. The car is red.",
+     "explanation": "Known now: das."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie kommt aus ___ Italien.",
+     "options": [
+      "dem",
+      "das",
+      "(no article)"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "She comes from Italy.",
+     "explanation": "Most countries have no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke gern ___ Wasser.",
+     "options": [
+      "ein",
+      "das",
+      "(no article)"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "I like drinking water.",
+     "explanation": "Uncountables in general: no article."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Second mention: Hier ist ein Park. ___ Park ist groß.",
+     "answers": [
+      "Der Park ist groß."
+     ],
+     "english": "The park is big.",
+     "explanation": "Already mentioned: der."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Article or not?",
+     "pairs": [
+      {
+       "left": "Er ist ___ Arzt.",
+       "right": "no article"
+      },
+      {
+       "left": "___ Mond ist hell.",
+       "right": "der"
+      },
+      {
+       "left": "Ich trinke ___ Milch. (in general)",
+       "right": "no article"
+      },
+      {
+       "left": "Das ist ___ Problem. (new)",
+       "right": "ein"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the situation and the article",
+     "pairs": [
+      {
+       "left": "first mention",
+       "right": "ein / eine"
+      },
+      {
+       "left": "already known",
+       "right": "der / die / das"
+      },
+      {
+       "left": "job after sein",
+       "right": "no article"
+      },
+      {
+       "left": "unique thing",
+       "right": "der / die / das (the sun)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Zero article (Nullartikel)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke morgens ___ Tee.",
+     "options": [
+      "(no article)",
+      "ein",
+      "den"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "I drink tea in the mornings.",
+     "explanation": "Drinks in general: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir brauchen ein Kilo ___ Kartoffeln.",
+     "options": [
+      "(no article)",
+      "die",
+      "eine"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "We need a kilo of potatoes.",
+     "explanation": "After quantities: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Sie ist ___ Ingenieurin.",
+     "options": [
+      "(no article)",
+      "eine",
+      "die"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "She is an engineer.",
+     "explanation": "Job after sein: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ist ___ Spanier.",
+     "options": [
+      "der",
+      "(no article)",
+      "ein"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "He is Spanish.",
+     "explanation": "Nationality: no article."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich habe keine Zeit. – Ich habe ___ Zeit!",
+     "options": [
+      "die",
+      "eine",
+      "(no article)"
+     ],
+     "answers": [
+      "(no article)"
+     ],
+     "english": "I have time!",
+     "explanation": "Abstract nouns in general: no article."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich kaufe zwei Liter ___ (milk).",
+     "answers": [
+      "Milch"
+     ],
+     "english": "I buy two litres of milk.",
+     "explanation": "Quantity + noun, no article."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Ring ist aus ___ (gold).",
+     "answers": [
+      "Gold"
+     ],
+     "english": "The ring is made of gold.",
+     "explanation": "Materials: no article."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Talk about it in general: Ich esse den Käse gern.",
+     "answers": [
+      "Ich esse gern Käse.",
+      "Ich esse Käse gern."
+     ],
+     "english": "I like cheese.",
+     "explanation": "In general: no article."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich möchte eine Tasse Kaffee."
+     ],
+     "english": "I'd like a cup of coffee.",
+     "explanation": "Quantity, then the noun without article."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Mein Bruder ist Koch."
+     ],
+     "english": "My brother is a cook.",
+     "explanation": "Job without article."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Article or zero article?",
+     "pairs": [
+      {
+       "left": "Ich trinke gern ___ Saft.",
+       "right": "zero"
+      },
+      {
+       "left": "___ Saft hier ist lecker.",
+       "right": "der"
+      },
+      {
+       "left": "Er ist ___ Lehrer.",
+       "right": "zero"
+      },
+      {
+       "left": "Ich habe ___ Idee! (new)",
+       "right": "eine"
+      }
+     ]
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the quantity and the food",
+     "pairs": [
+      {
+       "left": "ein Liter",
+       "right": "Milch"
+      },
+      {
+       "left": "eine Flasche",
+       "right": "Wasser"
+      },
+      {
+       "left": "ein Kilo",
+       "right": "Äpfel"
+      },
+      {
+       "left": "eine Tafel",
+       "right": "Schokolade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Punctuation (Satzzeichen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Wie alt bist du___ (which mark?)",
+     "options": [
+      "full stop",
+      "exclamation mark",
+      "question mark"
+     ],
+     "answers": [
+      "question mark"
+     ],
+     "english": "How old are you?",
+     "explanation": "A question ends with ?"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich wohne in Köln___ (which mark?)",
+     "options": [
+      "question mark",
+      "exclamation mark",
+      "full stop"
+     ],
+     "answers": [
+      "full stop"
+     ],
+     "english": "I live in Cologne.",
+     "explanation": "A statement ends with a full stop."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Mach bitte die Tür zu___ (which mark?)",
+     "options": [
+      "question mark",
+      "exclamation mark",
+      "comma"
+     ],
+     "answers": [
+      "exclamation mark"
+     ],
+     "english": "Please close the door!",
+     "explanation": "Commands often end with !"
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which sentence is right?",
+     "options": [
+      "Ich trinke Tee, und Kaffee.",
+      "Ich trinke Tee und Kaffee.",
+      "Ich trinke, Tee und Kaffee."
+     ],
+     "answers": [
+      "Ich trinke Tee und Kaffee."
+     ],
+     "english": "I drink tea and coffee.",
+     "explanation": "No comma before und."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which sentence is right?",
+     "options": [
+      "Ich bin müde aber, ich arbeite.",
+      "Ich bin müde, aber ich arbeite.",
+      "Ich bin müde aber ich arbeite."
+     ],
+     "answers": [
+      "Ich bin müde, aber ich arbeite."
+     ],
+     "english": "I'm tired, but I'm working.",
+     "explanation": "Comma before aber."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which list is right?",
+     "options": [
+      "Wir brauchen Eier, Mehl und Zucker.",
+      "Wir brauchen, Eier, Mehl, Zucker.",
+      "Wir brauchen Eier Mehl, und Zucker."
+     ],
+     "answers": [
+      "Wir brauchen Eier, Mehl und Zucker."
+     ],
+     "english": "We need eggs, flour and sugar.",
+     "explanation": "Commas in the list, none before und."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is written correctly?",
+     "options": [
+      "Ich habe einen Hund.",
+      "ich habe einen hund.",
+      "Ich habe Einen Hund."
+     ],
+     "answers": [
+      "Ich habe einen Hund."
+     ],
+     "english": "I have a dog.",
+     "explanation": "Capital at the start and for nouns."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is the polite question?",
+     "options": [
+      "Kommen Sie aus Wien?",
+      "Kommen sie aus Wien.",
+      "kommen Sie aus Wien?"
+     ],
+     "answers": [
+      "Kommen Sie aus Wien?"
+     ],
+     "english": "Are you from Vienna?",
+     "explanation": "Sie with a capital S, question mark at the end."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the German name and the English one",
+     "pairs": [
+      {
+       "left": "Punkt",
+       "right": "full stop"
+      },
+      {
+       "left": "Fragezeichen",
+       "right": "question mark"
+      },
+      {
+       "left": "Ausrufezeichen",
+       "right": "exclamation mark"
+      },
+      {
+       "left": "Komma",
+       "right": "comma"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "prompt": "Which mark goes at the end?",
+     "pairs": [
+      {
+       "left": "Woher kommst du",
+       "right": "question mark"
+      },
+      {
+       "left": "Ich komme aus Peru",
+       "right": "full stop"
+      },
+      {
+       "left": "Vorsicht",
+       "right": "exclamation mark"
+      },
+      {
+       "left": "Hast du Zeit",
+       "right": "question mark"
+      },
+      {
+       "left": "Das ist mein Auto",
+       "right": "full stop"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er sagt___ „Guten Morgen!“ (which mark?)",
+     "options": [
+      "comma",
+      "colon",
+      "full stop"
+     ],
+     "answers": [
+      "colon"
+     ],
+     "english": "He says: “Good morning!”",
+     "explanation": "A colon before direct speech."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is right?",
+     "options": [
+      "Ich komme nicht denn, ich bin krank.",
+      "Ich komme nicht, denn ich bin krank.",
+      "Ich komme nicht denn ich bin krank."
+     ],
+     "answers": [
+      "Ich komme nicht, denn ich bin krank."
+     ],
+     "english": "I'm not coming because I'm ill.",
+     "explanation": "Comma before denn."
+    }
+   ]
+  }
+ ]
+}

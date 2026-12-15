@@ -1,0 +1,628 @@
+{
+ "topics": [
+  {
+   "topic": "Separable and inseparable verbs (trennbare und untrennbare Verben)",
+   "exercises": [
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich stehe jeden Tag um sechs Uhr auf."
+     ],
+     "english": "I get up at six every day.",
+     "explanation": "The prefix auf goes to the end."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wann fängt der Kurs an?"
+     ],
+     "english": "When does the course start?",
+     "explanation": "anfangen: an at the end."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Wir kaufen am Samstag ein."
+     ],
+     "english": "We go shopping on Saturday.",
+     "explanation": "einkaufen: ein at the end."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Er ___ seine Freundin ___.",
+     "options": [
+      "ruft … an",
+      "anruft … —",
+      "ruft … —"
+     ],
+     "answers": [
+      "ruft … an"
+     ],
+     "english": "He calls his girlfriend.",
+     "explanation": "anrufen splits: ruft … an."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich ___ meine Oma.",
+     "options": [
+      "besuche",
+      "suche … be",
+      "be … suche"
+     ],
+     "answers": [
+      "besuche"
+     ],
+     "english": "I visit my grandma.",
+     "explanation": "be- is inseparable."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ du die Frage?",
+     "options": [
+      "Ver … stehst",
+      "Stehst … ver",
+      "Verstehst"
+     ],
+     "answers": [
+      "Verstehst"
+     ],
+     "english": "Do you understand the question?",
+     "explanation": "ver- never separates."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Wann stehst du am Sonntag ___?",
+     "answers": [
+      "auf"
+     ],
+     "english": "When do you get up on Sunday?",
+     "explanation": "aufstehen."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Kommst du heute Abend ___? (mitkommen)",
+     "answers": [
+      "mit"
+     ],
+     "english": "Are you coming along tonight?",
+     "explanation": "mitkommen: mit at the end."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Zug ___ um 9 Uhr ab. (abfahren)",
+     "answers": [
+      "fährt"
+     ],
+     "english": "The train leaves at 9.",
+     "explanation": "abfahren: fährt … ab, a → ä."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a sentence with er: fernsehen, am Abend",
+     "answers": [
+      "Er sieht am Abend fern."
+     ],
+     "english": "He watches TV in the evening.",
+     "explanation": "sehen → sieht, fern at the end."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Make a question with du: einkaufen, heute",
+     "answers": [
+      "Kaufst du heute ein?"
+     ],
+     "english": "Are you going shopping today?",
+     "explanation": "Verb first, ein at the end."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Separable or inseparable?",
+     "pairs": [
+      {
+       "left": "aufräumen",
+       "right": "separable"
+      },
+      {
+       "left": "bekommen",
+       "right": "inseparable"
+      },
+      {
+       "left": "anfangen",
+       "right": "separable"
+      },
+      {
+       "left": "erzählen",
+       "right": "inseparable"
+      },
+      {
+       "left": "zumachen",
+       "right": "separable"
+      },
+      {
+       "left": "vergessen",
+       "right": "inseparable"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "topic": "Adverbs and conjunctions (Adverbien und Konjunktionen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Ich esse, ___ ich habe Hunger.",
+     "options": [
+      "danach",
+      "denn",
+      "dann"
+     ],
+     "answers": [
+      "denn"
+     ],
+     "english": "I'm eating because I'm hungry.",
+     "explanation": "denn = because, normal word order."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Zuerst frühstücke ich, ___ gehe ich zur Arbeit.",
+     "options": [
+      "und dann ich",
+      "dann",
+      "denn"
+     ],
+     "answers": [
+      "dann"
+     ],
+     "english": "First I have breakfast, then I go to work.",
+     "explanation": "dann takes position 1: dann gehe ich."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich trinke keinen Tee, ___ Kaffee.",
+     "options": [
+      "sondern",
+      "aber",
+      "oder"
+     ],
+     "answers": [
+      "sondern"
+     ],
+     "english": "I don't drink tea but coffee.",
+     "explanation": "After a negation: sondern."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Möchtest du Wasser ___ Saft?",
+     "options": [
+      "aber",
+      "oder",
+      "denn"
+     ],
+     "answers": [
+      "oder"
+     ],
+     "english": "Would you like water or juice?",
+     "explanation": "oder = or."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Which is right?",
+     "options": [
+      "Danach gehe ich nach Hause.",
+      "Danach ich gehe nach Hause.",
+      "Danach nach Hause ich gehe."
+     ],
+     "answers": [
+      "Danach gehe ich nach Hause."
+     ],
+     "english": "After that I go home.",
+     "explanation": "Adverb first, then the verb."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich lerne Deutsch, denn ich wohne in Berlin."
+     ],
+     "english": "I learn German because I live in Berlin.",
+     "explanation": "After denn: subject, verb."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Zuerst dusche ich, dann frühstücke ich."
+     ],
+     "english": "First I shower, then I have breakfast.",
+     "explanation": "After zuerst and dann the verb comes next."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Das Wetter ist schön, ___ es ist kalt.",
+     "answers": [
+      "aber"
+     ],
+     "english": "The weather is nice, but it's cold.",
+     "explanation": "Contrast: aber."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich gehe einkaufen ___ du kochst.",
+     "answers": [
+      "und"
+     ],
+     "english": "I go shopping and you cook.",
+     "explanation": "und: no comma, normal word order."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Start with dann: Ich gehe ins Bett.",
+     "answers": [
+      "Dann gehe ich ins Bett."
+     ],
+     "english": "Then I go to bed.",
+     "explanation": "dann in position 1, verb second."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Join with denn: Ich komme nicht. Ich bin krank.",
+     "answers": [
+      "Ich komme nicht, denn ich bin krank."
+     ],
+     "english": "I'm not coming because I'm ill.",
+     "explanation": "Comma before denn, no change in word order."
+    },
+    {
+     "kind": "sort",
+     "prompt": "Position 0 or position 1?",
+     "pairs": [
+      {
+       "left": "und",
+       "right": "position 0"
+      },
+      {
+       "left": "dann",
+       "right": "position 1"
+      },
+      {
+       "left": "aber",
+       "right": "position 0"
+      },
+      {
+       "left": "danach",
+       "right": "position 1"
+      },
+      {
+       "left": "denn",
+       "right": "position 0"
+      },
+      {
+       "left": "zuerst",
+       "right": "position 1"
+      }
+     ],
+     "explanation": "Conjunctions stand outside the sentence; adverbs take the first place."
+    }
+   ]
+  },
+  {
+   "topic": "Ordinal numbers (Ordinalzahlen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Heute ist der ___ Mai. (1.)",
+     "options": [
+      "erste",
+      "einte",
+      "einste"
+     ],
+     "answers": [
+      "erste"
+     ],
+     "english": "Today is the first of May.",
+     "explanation": "1. = erste."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Mein Geburtstag ist am ___ März. (3.)",
+     "options": [
+      "dreiten",
+      "dritten",
+      "dritte"
+     ],
+     "answers": [
+      "dritten"
+     ],
+     "english": "My birthday is on the third of March.",
+     "explanation": "am + -en: am dritten."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir fahren am ___ Juli. (7.)",
+     "options": [
+      "siebte",
+      "siebenten",
+      "siebten"
+     ],
+     "answers": [
+      "siebten"
+     ],
+     "english": "We leave on the seventh of July.",
+     "explanation": "7. = siebte, am siebten."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Heute ist der ___ Oktober. (20.)",
+     "options": [
+      "zwanzigte",
+      "zwanzigsten",
+      "zwanzigste"
+     ],
+     "answers": [
+      "zwanzigste"
+     ],
+     "english": "Today is the twentieth of October.",
+     "explanation": "From 20: -ste."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Kurs beginnt am ___ Januar. (8.)",
+     "answers": [
+      "achten"
+     ],
+     "english": "The course starts on the eighth of January.",
+     "explanation": "8. = acht + en: achten."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Heute ist der ___ April. (2.)",
+     "answers": [
+      "zweite"
+     ],
+     "english": "Today is the second of April.",
+     "explanation": "2. = zweite."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Silvester ist am ___ Dezember. (31.)",
+     "answers": [
+      "einunddreißigsten"
+     ],
+     "english": "New Year's Eve is on the thirty-first of December.",
+     "explanation": "31. = einunddreißigste, am …sten."
+    },
+    {
+     "kind": "match",
+     "prompt": "Match the number and the ordinal",
+     "pairs": [
+      {
+       "left": "1.",
+       "right": "erste"
+      },
+      {
+       "left": "3.",
+       "right": "dritte"
+      },
+      {
+       "left": "7.",
+       "right": "siebte"
+      },
+      {
+       "left": "11.",
+       "right": "elfte"
+      },
+      {
+       "left": "30.",
+       "right": "dreißigste"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Write the date in words: Heute ist der 4. Juni.",
+     "answers": [
+      "Heute ist der vierte Juni."
+     ],
+     "english": "Today is the fourth of June.",
+     "explanation": "4. = vierte."
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer with am: Wann hast du Geburtstag? (15. August)",
+     "answers": [
+      "Am fünfzehnten August."
+     ],
+     "english": "On the fifteenth of August.",
+     "explanation": "am + fünfzehnten."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Der Wievielte ist heute?",
+     "options": [
+      "Heute ist der zehnte.",
+      "Heute ist zehn.",
+      "Heute ist am zehnten."
+     ],
+     "answers": [
+      "Heute ist der zehnte."
+     ],
+     "english": "What's the date today? – It's the tenth.",
+     "explanation": "der + ordinal number."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich habe am neunten Mai Geburtstag."
+     ],
+     "english": "My birthday is on the ninth of May.",
+     "explanation": "am neunten Mai."
+    }
+   ]
+  },
+  {
+   "topic": "Time prepositions (temporale Präpositionen)",
+   "exercises": [
+    {
+     "kind": "choice",
+     "prompt": "Der Film beginnt ___ 20 Uhr.",
+     "options": [
+      "im",
+      "um",
+      "am"
+     ],
+     "answers": [
+      "um"
+     ],
+     "english": "The film starts at 8 pm.",
+     "explanation": "Clock time: um."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Wir treffen uns ___ Freitag.",
+     "options": [
+      "im",
+      "um",
+      "am"
+     ],
+     "answers": [
+      "am"
+     ],
+     "english": "We meet on Friday.",
+     "explanation": "Days: am."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ August fahre ich nach Spanien.",
+     "options": [
+      "Um",
+      "Im",
+      "Am"
+     ],
+     "answers": [
+      "Im"
+     ],
+     "english": "In August I'm going to Spain.",
+     "explanation": "Months: im."
+    },
+    {
+     "kind": "choice",
+     "prompt": "___ Winter ist es kalt.",
+     "options": [
+      "Am",
+      "Um",
+      "Im"
+     ],
+     "answers": [
+      "Im"
+     ],
+     "english": "In winter it's cold.",
+     "explanation": "Seasons: im."
+    },
+    {
+     "kind": "choice",
+     "prompt": "Ich arbeite ___ Abend.",
+     "options": [
+      "im",
+      "am",
+      "um"
+     ],
+     "answers": [
+      "am"
+     ],
+     "english": "I work in the evening.",
+     "explanation": "Parts of the day: am (but in der Nacht)."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Der Supermarkt ist von 8 ___ 20 Uhr geöffnet.",
+     "answers": [
+      "bis"
+     ],
+     "english": "The supermarket is open from 8 am to 8 pm.",
+     "explanation": "von … bis."
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ Montag habe ich einen neuen Job. (from … on)",
+     "answers": [
+      "Ab"
+     ],
+     "english": "From Monday I have a new job.",
+     "explanation": "ab = from then on."
+    },
+    {
+     "kind": "gap",
+     "prompt": "Ich schlafe ___ der Nacht.",
+     "answers": [
+      "in"
+     ],
+     "english": "I sleep at night.",
+     "explanation": "in der Nacht."
+    },
+    {
+     "kind": "gap",
+     "prompt": "___ dem Essen trinke ich einen Espresso. (after)",
+     "answers": [
+      "Nach"
+     ],
+     "english": "After the meal I drink an espresso.",
+     "explanation": "nach = after."
+    },
+    {
+     "kind": "sort",
+     "prompt": "um, am or im?",
+     "pairs": [
+      {
+       "left": "Mittwoch",
+       "right": "am"
+      },
+      {
+       "left": "halb drei",
+       "right": "um"
+      },
+      {
+       "left": "Sommer",
+       "right": "im"
+      },
+      {
+       "left": "Wochenende",
+       "right": "am"
+      },
+      {
+       "left": "Dezember",
+       "right": "im"
+      },
+      {
+       "left": "Mitternacht",
+       "right": "um"
+      }
+     ]
+    },
+    {
+     "kind": "transform",
+     "prompt": "Answer with a preposition: Wann hast du Deutsch? (Dienstag)",
+     "answers": [
+      "Am Dienstag."
+     ],
+     "english": "On Tuesday.",
+     "explanation": "Days: am."
+    },
+    {
+     "kind": "order",
+     "prompt": "Build the sentence",
+     "answers": [
+      "Ich habe am Montag um 10 Uhr einen Termin.",
+      "Am Montag um 10 Uhr habe ich einen Termin."
+     ],
+     "english": "I have an appointment on Monday at 10.",
+     "explanation": "Time: am Montag um 10 Uhr."
+    }
+   ]
+  }
+ ]
+}
