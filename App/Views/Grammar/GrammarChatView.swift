@@ -108,7 +108,7 @@ struct TutorChatView: View {
                 }
             }
             .fullScreenCover(isPresented: $showsCamera) {
-                CameraPicker { image in pendingImage = image }
+                CameraPicker(isPresented: $showsCamera) { image in pendingImage = image }
                     .ignoresSafeArea()
             }
             .confirmationDialog("Clear this chat?", isPresented: $confirmsClear, titleVisibility: .visible) {

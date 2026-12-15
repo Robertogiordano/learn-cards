@@ -15,6 +15,7 @@ struct LearnCardsApp: App {
 struct RootView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.modelContext) private var context
+    @ObservedObject private var extractions = ExtractionCenter.shared
 
     var body: some View {
         TabView {
@@ -32,6 +33,7 @@ struct RootView: View {
                 .assistantContext("Add tab", details: "Take or choose a photo of a book page to extract words, phrases or verbs with AI.",
                                   suggestions: ["How do I import a page?", "Words, Phrases or Verbs: which should I pick?"])
                 .tabItem { Label("Add", systemImage: "camera") }
+                .badge(extractions.pendingCount)
             SettingsView()
                 .assistantContext("Settings tab", details: "Daily goal and reminder, OpenRouter key, extraction and grammar models, study options, statistics dashboard, assistant button, phrase import and backup.",
                                   suggestions: ["Which model should I choose?", "How do I back up my words?"])
