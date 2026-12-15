@@ -123,6 +123,11 @@ struct VocabularySearchResults: View {
                             }
                         }
                         .buttonStyle(.plain)
+                        .swipeActions {
+                            Button("Delete", systemImage: "trash", role: .destructive) {
+                                WordCleanup.delete([word], context: context)
+                            }
+                        }
                     }
                 }
             }
@@ -168,8 +173,10 @@ struct VocabularySearchResults: View {
                 ContentUnavailableView.search(text: query)
             }
         }
+        .assistantContext("Vocabulary search", details: "Search: \(query)\nWords found:\n" + foundWords.assistantSummary(limit: 30))
         .sheet(item: $editingWord) { word in
-            WordEditView(title: "Edit", entry: word.entry, themes: words.categories) { updated in
+            WordEditView(title: "Edit", entry: word.entry, themes: words.categories,
+                         onDelete: { WordCleanup.delete([word], context: context) }) { updated in
                 word.update(from: updated)
                 try? context.save()
             }
@@ -203,6 +210,12 @@ struct WordsListView: View {
     @Query private var verbs: [Verb]
     @State private var moveProgress: Int?
     @State private var moveMessage: String?
+    @State private var editMode = EditMode.inactive
+    @State private var selection = Set<UUID>()
+    @State private var confirmsDeleteSelection = false
+    @State private var showsDuplicates = false
+
+    private var isSelecting: Bool { editMode.isEditing }
 
     /// Words marked as verbs: they belong to the verb section, with their tables.
     private var verbWords: [Word] { words.filter { $0.partOfSpeech == .verb } }
@@ -230,22 +243,37 @@ struct WordsListView: View {
     }
 
     var body: some View {
-        Group {
-            List {
+        let duplicateGroups = words.duplicateGroups
+        return Group {
+            List(selection: $selection) {
                 if !words.isEmpty {
                     Text("\(words.count) words in \(words.categories.count) themes · \(dueCount) to review")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .listRowBackground(Color.clear)
                 }
-                if !verbWords.isEmpty {
+                if !duplicateGroups.isEmpty && !isSelecting {
+                    duplicatesSection(duplicateGroups)
+                }
+                if !verbWords.isEmpty && !isSelecting {
                     moveVerbsSection
                 }
                 ForEach(sections) { section in
                     Section {
                         ForEach(section.words) { word in
-                            Button { editing = word } label: { WordRow(word: word) }
-                                .buttonStyle(.plain)
+                            Group {
+                                if isSelecting {
+                                    WordRow(word: word)
+                                } else {
+                                    Button { editing = word } label: { WordRow(word: word) }
+                                        .buttonStyle(.plain)
+                                }
+                            }
+                            .tag(word.id)
+                            .contextMenu {
+                                Button("Edit", systemImage: "pencil") { editing = word }
+                                Button("Delete", systemImage: "trash", role: .destructive) { delete([word]) }
+                            }
                         }
                         .onDelete { offsets in delete(offsets.map { section.words[$0] }) }
                     } header: {
@@ -262,46 +290,116 @@ struct WordsListView: View {
                     )
                 }
             }
-            .navigationTitle("Vocabulary")
+            .environment(\.editMode, $editMode)
+            .navigationTitle(isSelecting ? (selection.isEmpty ? "Select words" : "\(selection.count) selected") : "Vocabulary")
+            .assistantContext("Vocabulary · Words",
+                              details: "\(words.count) words in \(words.categories.count) themes, \(dueCount) to review, \(duplicateGroups.count) duplicated.\n" + visibleWords.assistantSummary(),
+                              suggestions: ["Which of my words are easy to confuse?", "Quiz me on five of these words"])
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Menu {
-                        Picker("Sort themes", selection: $themeSortRaw) {
-                            ForEach(ThemeSort.allCases) { sort in
-                                Label(sort.title, systemImage: sort.systemImage).tag(sort.rawValue)
+                if isSelecting {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button(selection.count == visibleWords.count ? "Deselect all" : "Select all") {
+                            selection = selection.count == visibleWords.count ? [] : Set(visibleWords.map(\.id))
+                        }
+                    }
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button("Done") { stopSelecting() }
+                            .fontWeight(.semibold)
+                    }
+                    ToolbarItem(placement: .bottomBar) {
+                        Button(role: .destructive) {
+                            confirmsDeleteSelection = true
+                        } label: {
+                            Label(selection.isEmpty ? "Delete" : "Delete \(selection.count)", systemImage: "trash")
+                                .labelStyle(.titleAndIcon)
+                        }
+                        .tint(.red)
+                        .disabled(selection.isEmpty)
+                    }
+                } else {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Menu {
+                            Picker("Sort themes", selection: $themeSortRaw) {
+                                ForEach(ThemeSort.allCases) { sort in
+                                    Label(sort.title, systemImage: sort.systemImage).tag(sort.rawValue)
+                                }
                             }
-                        }
-                        .pickerStyle(.menu)
-                        Picker("Sort words", selection: $sort) {
-                            ForEach(VocabularySort.allCases) { Text($0.title).tag($0) }
-                        }
-                        .pickerStyle(.menu)
-                        Picker("Theme", selection: $themeFilter) {
-                            Text("All themes").tag(String?.none)
-                            ForEach(words.categories, id: \.self) { theme in
-                                Text(theme).tag(String?.some(theme))
+                            .pickerStyle(.menu)
+                            Picker("Sort words", selection: $sort) {
+                                ForEach(VocabularySort.allCases) { Text($0.title).tag($0) }
                             }
+                            .pickerStyle(.menu)
+                            Picker("Theme", selection: $themeFilter) {
+                                Text("All themes").tag(String?.none)
+                                ForEach(words.categories, id: \.self) { theme in
+                                    Text(theme).tag(String?.some(theme))
+                                }
+                            }
+                            Section {
+                                Button("Select words to delete", systemImage: "checkmark.circle") {
+                                    selection = []
+                                    withAnimation { editMode = .active }
+                                }
+                                .disabled(words.isEmpty)
+                                Button("Remove duplicates", systemImage: "square.on.square") { showsDuplicates = true }
+                                    .disabled(duplicateGroups.isEmpty)
+                            }
+                        } label: {
+                            Label("Sort and filter", systemImage: "line.3.horizontal.decrease.circle")
                         }
-                    } label: {
-                        Label("Sort and filter", systemImage: "line.3.horizontal.decrease.circle")
+                    }
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button { isAdding = true } label: { Label("Add", systemImage: "plus") }
                     }
                 }
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button { isAdding = true } label: { Label("Add", systemImage: "plus") }
+            }
+            .confirmationDialog(selection.count == 1 ? "Delete 1 word?" : "Delete \(selection.count) words?",
+                                isPresented: $confirmsDeleteSelection, titleVisibility: .visible) {
+                Button("Delete", role: .destructive) {
+                    delete(words.filter { selection.contains($0.id) })
+                    stopSelecting()
                 }
+            } message: {
+                Text("Their progress and statistics are lost.")
+            }
+            .sheet(isPresented: $showsDuplicates) {
+                DuplicatesView()
             }
             .sheet(item: $editing) { word in
-                WordEditView(title: "Edit", entry: word.entry, themes: words.categories) { updated in
+                WordEditView(title: "Edit", entry: word.entry, themes: words.categories,
+                             onDelete: { delete([word]) }) { updated in
                     word.update(from: updated)
                     try? context.save()
                 }
             }
             .sheet(isPresented: $isAdding) {
-                WordEditView(title: "New word", entry: VocabEntry(german: "", english: []), themes: words.categories) { entry in
+                WordEditView(title: "New word", entry: VocabEntry(german: "", english: []), themes: words.categories,
+                             checksDuplicates: true) { entry in
                     context.insert(Word(entry: entry))
                     try? context.save()
                 }
             }
+        }
+    }
+
+    private func stopSelecting() {
+        withAnimation {
+            editMode = .inactive
+            selection = []
+        }
+    }
+
+    private func duplicatesSection(_ groups: [DuplicateGroup]) -> some View {
+        let copies = groups.reduce(0) { $0 + $1.remove.count }
+        return Section {
+            Button {
+                showsDuplicates = true
+            } label: {
+                Label(groups.count == 1 ? "1 word is saved more than once" : "\(groups.count) words are saved more than once",
+                      systemImage: "square.on.square")
+            }
+        } footer: {
+            Text(copies == 1 ? "Review and merge the extra copy: progress and translations are kept." : "Review and merge the \(copies) extra copies: progress and translations are kept.")
         }
     }
 
@@ -350,10 +448,8 @@ struct WordsListView: View {
     }
 
     private func delete(_ targets: [Word]) {
-        for word in targets {
-            context.delete(word)
-        }
-        try? context.save()
+        selection.subtract(targets.map(\.id))
+        WordCleanup.delete(targets, context: context)
     }
 }
 

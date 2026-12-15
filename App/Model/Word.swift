@@ -363,3 +363,63 @@ extension Array where Element == Word {
         ThemeOrdering.themes(themeStats, by: sort)
     }
 }
+
+// MARK: - Statistics and duplicates
+
+extension Word {
+    /// The answer history the statistics dashboard ranks.
+    var statsInput: WordStatsInput {
+        let areas = StudyArea.allCases.filter { isApplicable(to: $0) }
+        return WordStatsInput(
+            id: id,
+            correct: timesCorrect,
+            wrong: timesWrong,
+            lapses: areas.reduce(0) { $0 + srs(for: $1).lapses },
+            streak: areas.map { streak(for: $0) }.max() ?? 0,
+            intervalDays: areas.map { srs(for: $0).intervalDays }.max() ?? 0
+        )
+    }
+
+    var mastery: WordMastery { WordStatistics.mastery(of: statsInput) }
+
+    var duplicateCandidate: DuplicateCandidate {
+        DuplicateCandidate(id: id, german: german, article: article, answers: timesCorrect + timesWrong,
+                           createdAt: createdAt)
+    }
+
+    /// Takes in a copy of the same word: translations together, missing details filled in,
+    /// answers added up. The copy's schedule is dropped, the kept one goes on.
+    func absorb(_ other: Word) {
+        english = DuplicateFinder.mergedEnglish(english, other.english)
+        absorbDetails(article: other.article, plural: other.plural, parts: other.compoundParts, emoji: other.emoji)
+        if category == VocabEntry.defaultCategory, other.category != VocabEntry.defaultCategory {
+            category = other.category
+        }
+        timesCorrect += other.timesCorrect
+        timesWrong += other.timesWrong
+        createdAt = min(createdAt, other.createdAt)
+        updatedAt = .now
+    }
+
+    /// A word typed again by hand: its translations join, missing details are filled in.
+    func absorb(_ entry: VocabEntry) {
+        english = DuplicateFinder.mergedEnglish(english, entry.english)
+        absorbDetails(article: entry.article, plural: entry.plural, parts: entry.parts, emoji: entry.emoji)
+        updatedAt = .now
+    }
+
+    private func absorbDetails(article other: Article?, plural otherPlural: String?, parts: [String], emoji otherEmoji: String) {
+        if article == nil, let other {
+            article = other
+            partOfSpeech = .noun
+        }
+        if !entry.hasPlural, let otherPlural, !otherPlural.trimmed.isEmpty { plural = otherPlural }
+        if compoundParts.count < 2, parts.count >= 2 { compoundParts = parts }
+        if emoji.isEmpty || emoji == "📝", !otherEmoji.isEmpty { emoji = otherEmoji }
+    }
+}
+
+extension Array where Element == Word {
+    /// Words saved more than once.
+    var duplicateGroups: [DuplicateGroup] { DuplicateFinder.groups(in: map(\.duplicateCandidate)) }
+}

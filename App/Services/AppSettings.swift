@@ -34,6 +34,8 @@ enum SettingsKey {
     static let reviewCreatesVerbSet = "reviewCreatesVerbSet"
     /// Model for grammar pills; empty = the extraction model.
     static let grammarModel = "grammarModel"
+    /// Shows the floating assistant button.
+    static let showAssistantButton = "showAssistantButton"
 }
 
 struct ModelOption: Identifiable {

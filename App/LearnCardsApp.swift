@@ -15,25 +15,39 @@ struct LearnCardsApp: App {
 struct RootView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.modelContext) private var context
+    @ObservedObject private var extractions = ExtractionCenter.shared
 
     var body: some View {
         TabView {
             PathView()
+                .assistantContext("Study tab", details: "The study home: daily goal and lesson, the path of themes with stars, free practice, word sets and more practice (numbers, time, compounds, phrases, verbs).",
+                                  suggestions: ["What should I study today?", "How do the stars work?"])
                 .tabItem { Label("Study", systemImage: "graduationcap") }
             GrammarView()
+                .assistantContext("Grammar tab", details: "The list of grammar pills: the A1 course in book order and topics beyond the course.",
+                                  suggestions: ["Which grammar topic should I start with?", "Explain the German cases simply"])
                 .tabItem { Label("Grammar", systemImage: "pills") }
             VocabularyView()
                 .tabItem { Label("Vocabulary", systemImage: "books.vertical") }
             ImportView()
+                .assistantContext("Add tab", details: "Take or choose a photo of a book page to extract words, phrases or verbs with AI.",
+                                  suggestions: ["How do I import a page?", "Words, Phrases or Verbs: which should I pick?"])
                 .tabItem { Label("Add", systemImage: "camera") }
+                .badge(extractions.pendingCount)
             SettingsView()
+                .assistantContext("Settings tab", details: "Daily goal and reminder, OpenRouter key, extraction and grammar models, study options, statistics dashboard, assistant button, phrase import and backup.",
+                                  suggestions: ["Which model should I choose?", "How do I back up my words?"])
                 .tabItem { Label("Settings", systemImage: "gearshape") }
         }
         // Reminders are planned a week ahead: refresh them whenever the app comes back.
         .onChange(of: scenePhase) { _, phase in
-            if phase == .active { ReminderScheduler.reschedule() }
+            if phase == .active {
+                ReminderScheduler.reschedule()
+                AssistantOverlay.shared.install()
+            }
         }
         .task {
+            AssistantOverlay.shared.install()
             renameLegacyDefaults()
             migrateSeparableVerbs()
         }

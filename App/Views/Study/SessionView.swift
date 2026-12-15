@@ -55,6 +55,7 @@ struct SessionView: View {
             // Never let the screen underneath show through.
             .background(Color(uiColor: .systemBackground).ignoresSafeArea())
             .navigationBarTitleDisplayMode(.inline)
+            .assistantContext(session.assistantScreen)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Close") { dismiss() }
